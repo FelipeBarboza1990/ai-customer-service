@@ -1,0 +1,37 @@
+text,category
+"Vi dois lançamentos iguais na fatura do meu cartão referentes a vocês",billing
+"Até quando posso pagar a conta sem pagar juros?",billing
+"O recibo que vocês mandaram está com o meu endereço antigo",billing
+"Meu banco recusou o débito automático este mês, como regularizo?",billing
+"Esperava pagar o valor promocional e veio o valor cheio",billing
+"Preciso de um comprovante de quitação para a contabilidade",billing
+"Desde a última atualização o login demora e depois cai com erro de conexão",technical
+"A planilha importada some depois que salvo",technical
+"O leitor de código de barras não é reconhecido pelo programa",technical
+"Lentidão absurda ao abrir qualquer tela hoje",technical
+"O sinal da fibra caiu e a ONU está com a luz LOS acesa",technical
+"As notificações por e-mail do sistema pararam de chegar",technical
+"Meu filho trocou minha senha e agora não entro",account
+"Quero que o acesso da contadora seja só de leitura",account
+"Fiz o cadastro com o CPF errado, como corrijo?",account
+"Bloquearam meu usuário e preciso trabalhar agora",account
+"O SMS com o código não chega no número novo",account
+"Como deixo de ser o administrador principal da conta?",account
+"Não tenho mais interesse e quero finalizar o contrato",cancellation
+"Peço que não cobrem a próxima mensalidade pois estou saindo",cancellation
+"Qual o procedimento para dar baixa no serviço?",cancellation
+"Vou trocar de fornecedor no fim do trimestre e preciso encerrar",cancellation
+"Cancelem a renovação automática, por favor",cancellation
+"Gostaria de devolver o produto e encerrar a assinatura",cancellation
+"Vocês emitem proposta para licitação pública?",sales
+"Quero colocar mais cinco pessoas no meu plano",sales
+"Há condição especial para quem paga à vista?",sales
+"Me passem a tabela de valores atualizada",sales
+"Tenho uma rede de lojas e queria conhecer a solução",sales
+"É possível incluir suporte prioritário no contrato?",sales
+"Que falta de respeito, ninguém me dá uma posição",complaint
+"Pela terceira vez o problema volta e vocês fingem que resolveram",complaint
+"A atendente riu da minha pergunta, achei um desrespeito",complaint
+"Esperei duas horas na fila do telefone e desligaram",complaint
+"Estou arrependido de ter contratado vocês",complaint
+"Vou levar o caso ao Juizado se não houver solução",complaint

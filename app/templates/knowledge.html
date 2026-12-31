@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block head %}<script src="/static/js/knowledge.js" defer></script>{% endblock %}
+{% block content %}
+<div class="topbar"><h1>Base de conhecimento</h1><span class="muted small">Usada pelo assistente para sugerir respostas</span></div>
+<div class="grid detail">
+  <div class="grid" style="gap:12px" id="articles"></div>
+  {% if user.role == "admin" %}
+  <form class="card" id="article-form">
+    <h2>Novo artigo</h2>
+    <div class="field"><label for="a-title">Título</label><input id="a-title" name="title" required minlength="3"></div>
+    <div class="field"><label for="a-category">Categoria</label><select id="a-category" name="category"></select></div>
+    <div class="field"><label for="a-content">Conteúdo</label><textarea id="a-content" name="content" required minlength="5"></textarea></div>
+    <button class="btn primary" style="width:100%">Publicar</button>
+  </form>
+  {% else %}
+  <div class="card muted">Apenas administradores editam a base.</div>
+  {% endif %}
+</div>
+{% endblock %}

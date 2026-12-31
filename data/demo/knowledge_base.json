@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Segunda via de boleto e nota fiscal",
+    "category": "billing",
+    "content": "A segunda via do boleto fica em Financeiro > Faturas, no portal do cliente. A nota fiscal é emitida até 2 dias úteis após a confirmação do pagamento e enviada ao e-mail financeiro cadastrado. Para corrigir CNPJ ou endereço da nota, o cliente envia os dados corretos e a nota é cancelada e reemitida em até 5 dias úteis."
+  },
+  {
+    "title": "Cobrança em duplicidade e estorno",
+    "category": "billing",
+    "content": "Quando há cobrança duplicada no cartão, conferimos os dois lançamentos no extrato do gateway. Confirmada a duplicidade, o estorno é solicitado no mesmo dia e aparece na fatura do cartão em até 2 ciclos, conforme o banco emissor. Pagamentos por Pix ou boleto em duplicidade são devolvidos por Pix em até 5 dias úteis."
+  },
+  {
+    "title": "Vencimento, juros e parcelamento",
+    "category": "billing",
+    "content": "O cliente pode mudar a data de vencimento uma vez a cada 6 meses. Pagamentos após o vencimento têm multa de 2% e juros de 1% ao mês. Faturas em atraso podem ser parceladas em até 3 vezes no cartão, com aprovação do setor financeiro."
+  },
+  {
+    "title": "Internet lenta ou caindo",
+    "category": "technical",
+    "content": "Passos: 1) reiniciar o roteador e a ONU, aguardando 2 minutos; 2) testar a velocidade com cabo de rede; 3) verificar se a luz LOS da ONU está acesa (indica falta de sinal da fibra). Com LOS acesa ou queda total, abrir visita técnica com prioridade urgente. Velocidade abaixo de 80% do contratado no teste com cabo também gera visita."
+  },
+  {
+    "title": "Erros no sistema de gestão (erro 500, tela branca, relatórios)",
+    "category": "technical",
+    "content": "Pedir ao cliente o horário do erro, o navegador e um print. Limpar o cache e testar em janela anônima. Se o erro 500 se repetir, registrar o ID da requisição exibido na tela e escalar para o time de produto. Relatórios que não carregam costumam ser filtros de período muito longos: orientar a gerar por mês."
+  },
+  {
+    "title": "Integrações, API e webhooks",
+    "category": "technical",
+    "content": "Conferir na página de status se há instabilidade. Verificar se o token da integração não expirou (validade de 12 meses) e se o endereço do webhook responde com status 200. Webhooks com falha são reenviados 5 vezes ao longo de 24 horas."
+  },
+  {
+    "title": "Recuperação de senha e conta bloqueada",
+    "category": "account",
+    "content": "A recuperação de senha envia um link válido por 30 minutos ao e-mail cadastrado. Após 5 tentativas erradas, a conta é bloqueada por 15 minutos. Se o e-mail de recuperação não chegar, verificar a caixa de spam e confirmar o e-mail cadastrado. O desbloqueio manual exige confirmação de identidade do titular."
+  },
+  {
+    "title": "Usuários, permissões e autenticação em duas etapas",
+    "category": "account",
+    "content": "Apenas o administrador da conta adiciona ou remove usuários, em Configurações > Equipe. Cada usuário recebe um perfil de permissão (administrador, operador ou somente leitura). Quem perdeu o celular do autenticador deve pedir a redefinição da verificação em duas etapas, que exige confirmação do titular por e-mail."
+  },
+  {
+    "title": "Cancelamento de contrato",
+    "category": "cancellation",
+    "content": "O cancelamento pode ser pedido a qualquer momento. Planos mensais não têm multa; planos anuais têm multa proporcional de 20% dos meses restantes. Compras feitas pela internet podem ser canceladas em até 7 dias sem custo (direito de arrependimento). O protocolo é enviado por e-mail e o acesso segue ativo até o fim do período pago. Antes de concluir, oferecer a análise do motivo e as alternativas de plano."
+  },
+  {
+    "title": "Planos, preços e demonstração",
+    "category": "sales",
+    "content": "Planos: Essencial (até 5 usuários), Profissional (até 25 usuários) e Empresarial (acima de 25, com proposta). Pagamento anual tem 15% de desconto. Há teste gratuito de 14 dias e demonstração online agendada com um consultor. Pedidos de proposta são encaminhados ao time comercial, que responde em até 1 dia útil."
+  },
+  {
+    "title": "Upgrade e licenças adicionais",
+    "category": "sales",
+    "content": "O upgrade de plano é imediato e a diferença é cobrada de forma proporcional na próxima fatura. Licenças adicionais podem ser contratadas pelo administrador em Configurações > Assinatura ou com o time comercial."
+  },
+  {
+    "title": "Tratamento de reclamações",
+    "category": "complaint",
+    "content": "Reclamações têm prioridade alta. Reconhecer o problema e pedir desculpas sem culpar o cliente, resumir o histórico do caso, informar o próximo passo concreto e um prazo. Casos com menção a Procon, Juizado ou advogado são encaminhados ao supervisor no mesmo dia. Responder sempre com o número do protocolo."
+  }
+]

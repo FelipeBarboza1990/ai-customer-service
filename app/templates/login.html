@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · AI Customer Service</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/api.js" defer></script>
+  <script src="/static/js/login.js" defer></script>
+</head>
+<body>
+<div class="center-page">
+  <div class="card auth-card">
+    <div class="brand"><span class="brand-logo">✦</span> AI Customer Service</div>
+    <h1>Entrar no painel</h1>
+    <p class="muted">Atendimento com classificação automática de chamados e assistente de IA.</p>
+    <form id="login-form" data-next="{{ next }}">
+      <div class="field"><label for="username">Usuário</label><input id="username" name="username" autocomplete="username" required></div>
+      <div class="field"><label for="password">Senha</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn primary" type="submit" style="width:100%">Entrar</button>
+    </form>
+    {% if demo_mode %}
+    <div class="banner" style="margin-top:14px">Demonstração com dados fictícios. Entre como <code>camila</code> (atendente)
+      ou <code>admin</code>{% if demo_password %}, senha <code>{{ demo_password }}</code>{% endif %}.</div>
+    {% endif %}
+    <p class="small" style="margin-top:8px"><a href="/suporte">Sou cliente e quero abrir um chamado →</a></p>
+  </div>
+</div>
+</body>
+</html>

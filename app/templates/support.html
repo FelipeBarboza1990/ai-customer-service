@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abrir chamado · Suporte</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/api.js" defer></script>
+  <script src="/static/js/support.js" defer></script>
+</head>
+<body>
+<div class="center-page">
+  <div class="card auth-card" style="width:min(560px,100%)">
+    <div class="brand"><span class="brand-logo">✦</span> Central de suporte</div>
+    <h1>Abrir um chamado</h1>
+    <p class="muted">Descreva o problema. O sistema classifica o assunto e a prioridade automaticamente.</p>
+    {% if demo_mode %}<div class="banner">Demonstração: não use dados reais. O chamado entra no painel dos atendentes.</div>{% endif %}
+    <form id="support-form">
+      <div class="row">
+        <div class="field"><label for="name">Nome</label><input id="name" name="name" required minlength="2" maxlength="120"></div>
+        <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required></div>
+      </div>
+      <div class="field"><label for="subject">Assunto</label><input id="subject" name="subject" required minlength="3" maxlength="160"></div>
+      <div class="field"><label for="description">Descrição</label><textarea id="description" name="description" required minlength="5" maxlength="5000"></textarea></div>
+      <button class="btn primary" type="submit">Enviar chamado</button>
+    </form>
+    <div id="support-result" class="ai-output" hidden></div>
+    <p class="small" style="margin-top:12px"><a href="/login">Área do atendente →</a></p>
+  </div>
+</div>
+</body>
+</html>

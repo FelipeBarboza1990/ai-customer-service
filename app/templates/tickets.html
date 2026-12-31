@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block head %}<script src="/static/js/tickets.js" defer></script>{% endblock %}
+{% block content %}
+<div class="topbar">
+  <h1>Chamados</h1>
+  <div class="actions"><button class="btn primary" id="new-ticket">+ Novo chamado</button></div>
+</div>
+<div class="card">
+  <form class="row" id="filters">
+    <div><label for="f-q">Buscar</label><input id="f-q" name="q" placeholder="Assunto, cliente ou #número"></div>
+    <div><label for="f-status">Status</label>
+      <select id="f-status" name="status">
+        <option value="">Em aberto (todos)</option><option value="open">Aberto</option><option value="in_progress">Em atendimento</option>
+        <option value="waiting_customer">Aguardando cliente</option><option value="resolved">Resolvido</option><option value="closed">Fechado</option><option value="all">Todos</option>
+      </select></div>
+    <div><label for="f-category">Categoria</label>
+      <select id="f-category" name="category"><option value="">Todas</option></select></div>
+    <div><label for="f-priority">Prioridade</label>
+      <select id="f-priority" name="priority"><option value="">Todas</option></select></div>
+    <div style="flex:0"><label><input type="checkbox" name="needs_review" style="width:auto"> Revisar</label></div>
+  </form>
+  <div style="overflow-x:auto;margin-top:8px">
+    <table>
+      <thead><tr><th>#</th><th>Assunto</th><th class="hide-sm">Cliente</th><th>Categoria</th><th>Prioridade</th><th>Status</th><th class="hide-sm">Atendente</th><th class="hide-sm">Aberto em</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="pager"><span class="muted small" id="count"></span>
+    <div><button class="btn" id="prev">Anterior</button> <button class="btn" id="next">Próxima</button></div></div>
+</div>
+
+<dialog id="ticket-dialog">
+  <form class="card" id="ticket-form" method="dialog">
+    <h2>Novo chamado</h2>
+    <div class="field"><label for="t-customer-search">Cliente</label>
+      <input id="t-customer-search" placeholder="Digite nome ou e-mail" autocomplete="off">
+      <select id="t-customer" name="customer_id" required size="4" style="margin-top:6px"></select></div>
+    <div class="row">
+      <div class="field"><label for="t-channel">Canal</label>
+        <select id="t-channel" name="channel"><option value="phone">Telefone</option><option value="email">E-mail</option><option value="chat">Chat</option><option value="web">Site</option></select></div>
+    </div>
+    <div class="field"><label for="t-subject">Assunto</label><input id="t-subject" name="subject" required minlength="3" maxlength="160"></div>
+    <div class="field"><label for="t-description">Descrição</label><textarea id="t-description" name="description" required minlength="5"></textarea></div>
+    <div class="row" style="justify-content:flex-end">
+      <button class="btn ghost" value="cancel" formnovalidate style="flex:0">Cancelar</button>
+      <button class="btn primary" id="t-submit" value="ok" style="flex:0">Abrir e classificar</button>
+    </div>
+  </form>
+</dialog>
+{% endblock %}

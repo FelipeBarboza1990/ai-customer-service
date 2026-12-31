@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block head %}
+<script src="/static/vendor/chart.umd.min.js" defer></script>
+<script src="/static/js/dashboard.js" defer></script>
+{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div><h1>Dashboard de atendimento</h1><div class="muted small" id="generated"></div></div>
+  <div class="actions">
+    <select id="days" aria-label="Período">
+      <option value="7">Últimos 7 dias</option>
+      <option value="30" selected>Últimos 30 dias</option>
+      <option value="90">Últimos 90 dias</option>
+    </select>
+  </div>
+</div>
+<section class="grid kpis" id="kpis"></section>
+<section class="grid charts" style="margin-top:16px">
+  <div class="card"><h2>Chamados abertos × resolvidos por dia</h2><div class="chart-box"><canvas id="daily"></canvas></div></div>
+  <div class="card"><h2>Backlog por categoria</h2><div class="chart-box"><canvas id="category"></canvas></div></div>
+</section>
+<section class="grid charts-2" style="margin-top:16px">
+  <div class="card"><h2>Backlog por prioridade</h2><div class="chart-box"><canvas id="priority"></canvas></div></div>
+  <div class="card"><h2>Desempenho por atendente (período)</h2>
+    <table><thead><tr><th>Atendente</th><th>Em aberto</th><th>Resolvidos</th><th>Tempo médio</th></tr></thead>
+      <tbody id="agents"></tbody></table>
+  </div>
+</section>
+{% endblock %}

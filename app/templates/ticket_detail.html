@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block head %}<script src="/static/js/ticket_detail.js" defer></script>{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div><a href="/tickets" class="small">← Chamados</a><h1 id="t-title">Chamado #{{ ticket_id }}</h1><div id="t-badges" style="margin-top:6px"></div></div>
+</div>
+<div class="grid detail" id="ticket" data-ticket-id="{{ ticket_id }}">
+  <div class="grid" style="gap:16px">
+    <div class="card"><h2>Descrição</h2><div id="t-description" class="msg" style="white-space:pre-wrap"></div></div>
+    <div class="card ai-box">
+      <h2>Assistente de IA <span class="badge" id="ai-provider">{{ ai_provider }}</span></h2>
+      <div class="row" style="align-items:center">
+        <button class="btn primary" id="ai-reply" style="flex:0">Sugerir resposta</button>
+        <button class="btn" id="ai-summary" style="flex:0">Resumir chamado</button>
+      </div>
+      <div id="ai-output" class="ai-output" hidden></div>
+      <div id="ai-sources" class="small muted" style="margin-top:6px"></div>
+    </div>
+    <div class="card">
+      <h2>Responder</h2>
+      <form id="comment-form">
+        <div class="field"><textarea id="c-message" name="message" required minlength="5" placeholder="Mensagem para o cliente ou nota interna"></textarea></div>
+        <div class="row" style="align-items:center">
+          <select name="mode" style="flex:0;min-width:220px">
+            <option value="public">Resposta ao cliente</option>
+            <option value="internal">Nota interna</option>
+            <option value="customer">Registrar mensagem do cliente</option>
+          </select>
+          <button class="btn primary" style="flex:0">Enviar</button>
+        </div>
+      </form>
+    </div>
+    <div class="card"><h2>Histórico</h2><ul class="timeline" id="t-events"></ul></div>
+  </div>
+  <div class="grid" style="gap:16px">
+    <div class="card">
+      <h2>Detalhes</h2>
+      <dl class="kv" id="t-meta"></dl>
+    </div>
+    <div class="card">
+      <h2>Ações</h2>
+      <form id="update-form">
+        <div class="field"><label for="u-status">Status</label><select id="u-status" name="status"></select></div>
+        <div class="field"><label for="u-priority">Prioridade</label><select id="u-priority" name="priority"></select></div>
+        <div class="field"><label for="u-category">Categoria</label><select id="u-category" name="category"></select></div>
+        <div class="field"><label for="u-agent">Atendente</label><select id="u-agent" name="agent"></select></div>
+        <button class="btn primary" style="width:100%">Salvar alterações</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

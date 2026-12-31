@@ -1,0 +1,73 @@
+text,category
+"Me cobraram uma mensalidade a mais em dezembro, quero o estorno",billing
+"O boleto que chegou está com o código de barras ilegível",billing
+"Paguei com cartão de crédito e o pagamento consta como pendente",billing
+"Gostaria de receber a fatura por e-mail em vez de papel",billing
+"Há uma cobrança de multa que não faz sentido, nunca atrasei",billing
+"Minha empresa precisa da nota fiscal com o CNPJ correto",billing
+"O valor da mensalidade subiu sem aviso nenhum",billing
+"Fiz a transferência ontem mas a conta continua em débito",billing
+"Quero entender os itens cobrados na fatura de novembro",billing
+"Consigo pagar a mensalidade em duas vezes?",billing
+"O cartão foi recusado e cobraram juros mesmo assim",billing
+"Ainda não caiu o reembolso prometido há quinze dias",billing
+"Desde a manhã nenhum computador do escritório acessa o sistema",technical
+"Quando clico em exportar, aparece uma tela branca",technical
+"A rede wi-fi desconecta toda hora e o modem esquenta muito",technical
+"Os gráficos do painel ficam carregando infinitamente",technical
+"A velocidade contratada é 500 mega e chega 30",technical
+"O webhook de pedidos parou de chegar no nosso servidor",technical
+"Recebo mensagem de erro de certificado ao abrir o portal",technical
+"O app trava na tela de carregamento no Android",technical
+"Os boletos não estão sendo gerados pelo sistema, dá falha",technical
+"Uma atualização quebrou a emissão de relatórios",technical
+"A sincronização entre a loja e o ERP está atrasada horas",technical
+"Ninguém consegue imprimir as etiquetas desde a última versão",technical
+"Digito a senha certa e diz que está incorreta",account
+"Meu acesso foi suspenso e não sei o motivo",account
+"Como cadastro um colega para usar o sistema comigo?",account
+"O link para redefinir a senha expirou antes de eu abrir",account
+"Troquei de celular e perdi o autenticador",account
+"Preciso que o meu sócio tenha acesso de administrador",account
+"Quero atualizar o e-mail de login para o novo domínio",account
+"Uma ex-funcionária ainda consegue entrar na conta",account
+"O sistema me desloga sozinho o tempo todo",account
+"Não tenho permissão para ver o módulo financeiro",account
+"Recebi um alerta de login de outro estado, não fui eu",account
+"Gostaria de mudar o nome do responsável pelo cadastro",account
+"Decidi não continuar, como encerro minha assinatura?",cancellation
+"Peço o encerramento do contrato a partir do próximo mês",cancellation
+"Quero rescindir e saber quanto devo de multa",cancellation
+"Não renovem meu plano, por favor",cancellation
+"Vamos fechar a empresa e precisamos cancelar tudo",cancellation
+"Comprei por engano e quero desistir",cancellation
+"Solicito cancelamento imediato com reembolso dos dias não usados",cancellation
+"Como faço para parar de ser cobrado e sair do serviço?",cancellation
+"Encontramos outra solução e vamos descontinuar o uso",cancellation
+"Mudei de endereço para fora da área de cobertura, quero encerrar",cancellation
+"Desejo suspender definitivamente minha conta",cancellation
+"Por favor confirmem o cancelamento que pedi por telefone",cancellation
+"Qual o valor para cem usuários no plano anual?",sales
+"Queremos ampliar o contrato para mais duas filiais",sales
+"Vocês fazem preço especial para ONG?",sales
+"Tem como testar o sistema por alguns dias antes de assinar?",sales
+"Gostaria de uma apresentação para a diretoria",sales
+"Quanto custa o módulo de relatórios avançados?",sales
+"Posso migrar do plano básico para o completo agora?",sales
+"Quero um orçamento com implantação e treinamento",sales
+"Vocês atendem empresas em Minas Gerais?",sales
+"Qual a diferença de preço entre mensal e anual?",sales
+"Tenho interesse em revender o produto",sales
+"Quero contratar mais armazenamento para a minha conta",sales
+"Fui destratada pelo suporte e exijo retratação",complaint
+"Faz dez dias que espero e ninguém me responde",complaint
+"Vou cancelar e falar mal nas redes se não resolverem",complaint
+"O atendimento de vocês é péssimo",complaint
+"Marcaram visita e o técnico faltou de novo",complaint
+"Já expliquei o problema quatro vezes para atendentes diferentes",complaint
+"Me desligaram na cara durante a ligação",complaint
+"Vou acionar o Procon e o Reclame Aqui",complaint
+"Estou decepcionado com o serviço que contratei",complaint
+"Nunca vi uma empresa tratar o cliente desse jeito",complaint
+"Prometeram retorno e me ignoraram completamente",complaint
+"Quero falar com o gerente, o problema não foi resolvido",complaint

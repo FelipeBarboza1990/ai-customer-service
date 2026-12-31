@@ -1,0 +1,27 @@
+# Blueprint do Render (plano gratuito). Demo pública com SQLite efêmero:
+# a cada deploy/reinício o banco é recriado com dados fictícios recentes.
+# Para dados persistentes, defina DATABASE_URL com um PostgreSQL (ex.: Neon ou Render Postgres).
+services:
+  - type: web
+    name: ai-customer-service
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt && python -m app.ml.model
+    startCommand: sh scripts/start.sh
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEMO_MODE
+        value: "true"
+      - key: DEMO_PASSWORD
+        value: demo1234
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE_URL
+        value: sqlite:///./customer_service.db
+      - key: GEMINI_API_KEY
+        sync: false

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block head %}<script src="/static/js/assistant.js" defer></script>{% endblock %}
+{% block content %}
+<div class="topbar"><h1>Assistente de IA</h1><span class="badge">Provedor: {{ ai_provider }}</span></div>
+<div class="card ai-box" style="max-width:860px">
+  <p class="muted">Pergunte sobre políticas e procedimentos. O assistente busca os artigos mais relevantes da base de conhecimento
+    e responde com base neles{{ " usando o Gemini" if ai_provider == "Gemini" else " (modo offline: mostra os trechos dos artigos)" }}.
+    Dados pessoais (e-mail, CPF, telefone) são mascarados antes de qualquer envio externo.</p>
+  <form id="ask-form" class="row">
+    <div><input name="question" required minlength="3" maxlength="500" placeholder="Ex.: qual a multa para cancelar um plano anual?"></div>
+    <button class="btn primary" style="flex:0">Perguntar</button>
+  </form>
+  <div class="small muted" style="margin-top:8px">Sugestões:
+    <a href="#" class="suggest">Como estornar uma cobrança duplicada?</a> ·
+    <a href="#" class="suggest">O que fazer quando a luz LOS está acesa?</a> ·
+    <a href="#" class="suggest">Quanto tempo vale o link de recuperação de senha?</a>
+  </div>
+  <div id="answer" class="ai-output" hidden></div>
+  <div id="answer-sources" class="small muted" style="margin-top:6px"></div>
+</div>
+{% endblock %}

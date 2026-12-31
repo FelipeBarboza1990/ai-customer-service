@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block head %}<script src="/static/js/customers.js" defer></script>{% endblock %}
+{% block content %}
+<div class="topbar"><h1>Clientes</h1></div>
+<div class="grid detail">
+  <div class="card">
+    <div class="field"><input id="c-search" placeholder="Buscar por nome, e-mail ou empresa"></div>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>Nome</th><th>E-mail</th><th class="hide-sm">Empresa</th><th class="hide-sm">Telefone</th></tr></thead>
+      <tbody id="c-rows"></tbody>
+    </table></div>
+    <div class="pager"><span class="muted small" id="c-count"></span>
+      <div><button class="btn" id="c-prev">Anterior</button> <button class="btn" id="c-next">Próxima</button></div></div>
+  </div>
+  <div class="grid" style="gap:16px">
+    <form class="card" id="c-form">
+      <h2>Novo cliente</h2>
+      <div class="field"><label for="c-name">Nome</label><input id="c-name" name="name" required minlength="2"></div>
+      <div class="field"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" required></div>
+      <div class="field"><label for="c-phone">Telefone</label><input id="c-phone" name="phone" placeholder="(21) 99999-0000"></div>
+      <div class="field"><label for="c-company">Empresa</label><input id="c-company" name="company"></div>
+      <button class="btn primary" style="width:100%">Cadastrar</button>
+    </form>
+    <div class="card" id="c-detail" hidden></div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,1561 @@
+text,category
+"Por favor, o valor do reajuste não foi informado Segue o número do pedido para conferência.",billing
+"Boa tarde, por favor não renovem a assinatura anual Por favor confirmem por e-mail.",cancellation
+"Pessoal, o e-mail corporativo não está sincronizando Testei em outro computador e acontece o mesmo.",technical
+"Olá, quero cadastrar outra pessoa da equipe para usar a conta",account
+"Boa noite, paguei o boleto e o sistema ainda mostra a conta em aberto O comprovante está em anexo.",billing
+"Pessoal, não quero mais o serviço, por favor cancelem Quero saber se existe multa.",cancellation
+Tenho interesse em ser revendedor Aguardo o contato de um consultor.,sales
+"Olá, preciso de um orçamento com treinamento da equipe",sales
+"Pessoal, o sistema desconecta minha sessão o tempo todo",account
+"Oi, tudo bem? preciso trocar o e-mail cadastrado Meu usuário é o mesmo de sempre.",account
+"Boa noite, desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+"Olá, não quero mais o serviço, por favor cancelem Por favor confirmem por e-mail.",cancellation
+"Boa tarde, fui ignorado depois de abrir o chamado",complaint
+"Pessoal, mudei para fora da área atendida e quero encerrar Por favor confirmem por e-mail.",cancellation
+"Boa noite, preciso dar acesso de administrador a um colega Meu usuário é o mesmo de sempre.",account
+"Por favor, quero testar o produto antes de assinar Aguardo o contato de um consultor.",sales
+"Bom dia, o técnico não apareceu na visita agendada Isso é inaceitável.",complaint
+"Por favor, gostaria de encerrar a assinatura no fim do mês Quero saber se existe multa.",cancellation
+"Boa tarde, o relatório não gera e mostra mensagem de falha Já reiniciei tudo e continua igual.",technical
+"Boa tarde, depois da atualização o painel não carrega os gráficos Isso está parando a nossa operação.",technical
+"Olá, o atendente foi grosseiro comigo Isso é inaceitável.",complaint
+"Prezados, quero receber a cobrança por e-mail",billing
+"Bom dia, já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.",complaint
+"Oi, tudo bem? paguei o boleto e o sistema ainda mostra a conta em aberto",billing
+Não consigo fazer login na minha conta Preciso acessar ainda hoje.,account
+Preciso de ajuda. meu acesso foi suspenso sem aviso Já tentei pelo aplicativo também.,account
+"Olá, preciso de um orçamento com treinamento da equipe Aguardo o contato de um consultor.",sales
+"Pessoal, não consigo fazer login na minha conta Meu usuário é o mesmo de sempre.",account
+Quero saber o preço do plano empresarial Aguardo o contato de um consultor.,sales
+Nunca fui tão mal tratado por uma empresa Espero uma solução definitiva.,complaint
+"Olá, quais são as diferenças entre os planos Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? estou muito insatisfeito com o atendimento",complaint
+Preciso de ajuda. o débito automático não foi feito e agora tem juros,billing
+"Bom dia, quero desistir da compra dentro do prazo de sete dias Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, o aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.",technical
+"Oi, tudo bem? preciso de uma proposta comercial para cinquenta usuários Aguardo o contato de um consultor.",sales
+"Bom dia, cobraram multa por atraso mas paguei em dia Segue o número do pedido para conferência.",billing
+"Bom dia, o aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.",technical
+O atendimento de vocês é péssimo,complaint
+"Prezados, o técnico não apareceu na visita agendada Quero falar com um supervisor.",complaint
+"Olá, quero cadastrar outra pessoa da equipe para usar a conta Já tentei pelo aplicativo também.",account
+"Olá, o atendente foi grosseiro comigo",complaint
+Nunca fui tão mal tratado por uma empresa Isso é inaceitável.,complaint
+"Oi, tudo bem? o certificado do site dá erro no navegador O problema começou depois das 14h.",technical
+"Oi, tudo bem? meu acesso foi suspenso sem aviso Já tentei pelo aplicativo também.",account
+"Bom dia, a cobrança continua vindo depois do pagamento",billing
+"Por favor, a qualidade do serviço piorou muito Isso é inaceitável.",complaint
+Preciso de ajuda. vamos descontinuar o uso do sistema Aguardo o protocolo do cancelamento.,cancellation
+"Bom dia, quero cadastrar outra pessoa da equipe para usar a conta Preciso acessar ainda hoje.",account
+"Bom dia, quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.",account
+"Por favor, minha sessão expira a cada poucos minutos Preciso acessar ainda hoje.",account
+Apareceu uma taxa que eu não reconheço na minha fatura O comprovante está em anexo.,billing
+"Por favor, não recebi a nota fiscal do último pagamento Preciso disso resolvido antes do vencimento.",billing
+Solicito o cancelamento e a devolução proporcional,cancellation
+"Prezados, a velocidade da internet está bem abaixo do contratado Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? a qualidade do serviço piorou muito Quero falar com um supervisor.",complaint
+"Prezados, solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? quero agendar uma demonstração do sistema Aguardo o contato de um consultor.",sales
+"Prezados, vou registrar reclamação no Procon se não resolverem Quero falar com um supervisor.",complaint
+"Boa tarde, preciso remover o acesso de um funcionário que saiu Já tentei pelo aplicativo também.",account
+Preciso de ajuda. já expliquei o mesmo problema para vários atendentes Isso é inaceitável.,complaint
+"Oi, tudo bem? o link de redefinição de senha expirou Já tentei pelo aplicativo também.",account
+Quero fazer upgrade do meu plano,sales
+"Por favor, o pix que fiz não foi reconhecido no pagamento O comprovante está em anexo.",billing
+"Boa noite, a internet está caindo várias vezes por dia Isso está parando a nossa operação.",technical
+"Boa noite, não quero mais o serviço, por favor cancelem Quero saber se existe multa.",cancellation
+"Pessoal, nunca fui tão mal tratado por uma empresa",complaint
+"Oi, tudo bem? quais são as diferenças entre os planos Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? decidimos parar de usar o serviço e encerrar o contrato Quero saber se existe multa.",cancellation
+Vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.,cancellation
+Preciso de ajuda. vou reclamar no Reclame Aqui Isso é inaceitável.,complaint
+"Bom dia, paguei o boleto e o sistema ainda mostra a conta em aberto Segue o número do pedido para conferência.",billing
+"Boa tarde, perdi o celular com o autenticador de dois fatores Já tentei pelo aplicativo também.",account
+"Prezados, preciso mudar a data de vencimento da fatura Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, o código de verificação em duas etapas não chega no celular",account
+"Boa noite, estou pagando por um serviço que não recebo Isso é inaceitável.",complaint
+"Boa noite, vou registrar reclamação no Procon se não resolverem Isso é inaceitável.",complaint
+"Bom dia, vocês têm desconto para pagamento anual Podem enviar por e-mail?",sales
+"Bom dia, nenhuma máquina do escritório abre o sistema Isso está parando a nossa operação.",technical
+"Bom dia, não entendi os valores cobrados neste mês",billing
+"Por favor, o sistema desconecta minha sessão o tempo todo Já tentei pelo aplicativo também.",account
+"Por favor, decidimos parar de usar o serviço e encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, aparece tela branca quando tento exportar o arquivo Já reiniciei tudo e continua igual.",technical
+"Oi, tudo bem? minha sessão expira a cada poucos minutos",account
+"Boa tarde, preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+"Boa noite, quero cadastrar outra pessoa da equipe para usar a conta Preciso acessar ainda hoje.",account
+Preciso de ajuda. solicito o cancelamento e a devolução proporcional Quero saber se existe multa.,cancellation
+Preciso de ajuda. cobraram multa por atraso mas paguei em dia,billing
+"Prezados, quero fazer upgrade do meu plano Somos uma empresa de 20 funcionários.",sales
+"Olá, a velocidade da internet está bem abaixo do contratado Já reiniciei tudo e continua igual.",technical
+"Boa tarde, estou muito insatisfeito com o atendimento",complaint
+"Prezados, o sistema desconecta minha sessão o tempo todo",account
+"Olá, preciso da nota fiscal com os dados da empresa",billing
+"Boa noite, o atendente foi grosseiro comigo Espero uma solução definitiva.",complaint
+"Boa tarde, a sincronização do estoque está travada",technical
+"Oi, tudo bem? o relatório não gera e mostra mensagem de falha O problema começou depois das 14h.",technical
+"Boa noite, nunca fui tão mal tratado por uma empresa Espero uma solução definitiva.",complaint
+Apareceu uma taxa que eu não reconheço na minha fatura Podem verificar o meu histórico de pagamentos?,billing
+"Prezados, por favor não renovem a assinatura anual Aguardo o protocolo do cancelamento.",cancellation
+"Prezados, já expliquei o mesmo problema para vários atendentes Espero uma solução definitiva.",complaint
+Preciso de ajuda. fui mal atendido na loja,complaint
+"Oi, tudo bem? vou reclamar no Reclame Aqui Isso é inaceitável.",complaint
+"Prezados, quero saber o preço do plano empresarial Aguardo o contato de um consultor.",sales
+"Pessoal, o pagamento no cartão ficou como pendente O comprovante está em anexo.",billing
+"Boa tarde, como faço para cancelar o plano sem multa Quero saber se existe multa.",cancellation
+"Por favor, como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+"Boa noite, quero fazer upgrade do meu plano Somos uma empresa de 20 funcionários.",sales
+"Boa noite, quero mudar o nome do responsável pelo cadastro Meu usuário é o mesmo de sempre.",account
+"Olá, o desconto combinado não apareceu no boleto Preciso disso resolvido antes do vencimento.",billing
+"Prezados, estou pagando por um serviço que não recebo",complaint
+"Olá, decidimos parar de usar o serviço e encerrar o contrato Quero saber se existe multa.",cancellation
+"Oi, tudo bem? estou muito insatisfeito com o atendimento Espero uma solução definitiva.",complaint
+"Oi, tudo bem? por favor não renovem a assinatura anual",cancellation
+"Pessoal, desejo encerrar definitivamente a minha conta Aguardo o protocolo do cancelamento.",cancellation
+"Olá, mudei para fora da área atendida e quero encerrar Por favor confirmem por e-mail.",cancellation
+"Boa tarde, preciso dar acesso de administrador a um colega Já tentei pelo aplicativo também.",account
+"Por favor, digito a senha correta e o sistema diz que está errada Preciso acessar ainda hoje.",account
+"Boa tarde, paguei o boleto e o sistema ainda mostra a conta em aberto Segue o número do pedido para conferência.",billing
+"Por favor, já abri três chamados e ninguém resolveu Espero uma solução definitiva.",complaint
+"Boa tarde, quero contratar mais espaço de armazenamento",sales
+"Boa tarde, fui ignorado depois de abrir o chamado Isso é inaceitável.",complaint
+"Por favor, quero parcelar a fatura em atraso Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, estou pagando por um serviço que não recebo Isso é inaceitável.",complaint
+Preciso de ajuda. aparece tela branca quando tento exportar o arquivo Isso está parando a nossa operação.,technical
+"Pessoal, o código de verificação em duas etapas não chega no celular",account
+"Boa noite, a sincronização do estoque está travada Já reiniciei tudo e continua igual.",technical
+"Prezados, estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+"Por favor, preciso de uma proposta comercial para cinquenta usuários Aguardo o contato de um consultor.",sales
+"Por favor, fui mal atendido na loja",complaint
+"Oi, tudo bem? a integração com a API parou de responder O problema começou depois das 14h.",technical
+"Oi, tudo bem? a empresa vai fechar e precisamos cancelar tudo",cancellation
+Minha conta foi bloqueada depois de várias tentativas,account
+"Olá, quero cancelar o meu contrato Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?",billing
+"Boa tarde, cobraram multa por atraso mas paguei em dia",billing
+"Boa noite, o sistema desconecta minha sessão o tempo todo",account
+"Prezados, o código de verificação em duas etapas não chega no celular Preciso acessar ainda hoje.",account
+"Olá, gostaria de contratar mais licenças Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?",billing
+"Boa tarde, a qualidade do serviço piorou muito Isso é inaceitável.",complaint
+Quero falar com o gerente sobre o descaso Quero falar com um supervisor.,complaint
+"Olá, vou mudar de cidade e preciso encerrar o contrato",cancellation
+"Prezados, queremos ampliar o contrato para outras filiais Aguardo o contato de um consultor.",sales
+"Bom dia, vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, não quero mais o serviço, por favor cancelem Por favor confirmem por e-mail.",cancellation
+"Prezados, a impressão de etiquetas parou depois da atualização O problema começou depois das 14h.",technical
+"Oi, tudo bem? nunca fui tão mal tratado por uma empresa Isso é inaceitável.",complaint
+"Prezados, gostaria de encerrar a assinatura no fim do mês",cancellation
+"Boa tarde, o débito automático não foi feito e agora tem juros O comprovante está em anexo.",billing
+"Por favor, preciso trocar o e-mail cadastrado Meu usuário é o mesmo de sempre.",account
+"Pessoal, o roteador fica com a luz vermelha piscando O problema começou depois das 14h.",technical
+Preciso de ajuda. gostaria de contratar o serviço de implantação Podem enviar por e-mail?,sales
+"Oi, tudo bem? quero falar com o gerente sobre o descaso Espero uma solução definitiva.",complaint
+"Pessoal, quero agendar uma demonstração do sistema",sales
+"Olá, vou reclamar no Reclame Aqui Quero falar com um supervisor.",complaint
+Preciso de ajuda. quero contratar mais espaço de armazenamento,sales
+"Pessoal, quero saber o preço do plano empresarial",sales
+"Olá, o código de verificação em duas etapas não chega no celular",account
+O atendimento de vocês é péssimo Quero falar com um supervisor.,complaint
+"Pessoal, preciso trocar o e-mail cadastrado Já tentei pelo aplicativo também.",account
+Já expliquei o mesmo problema para vários atendentes,complaint
+A sincronização do estoque está travada O problema começou depois das 14h.,technical
+"Boa noite, preciso de uma proposta comercial para cinquenta usuários Somos uma empresa de 20 funcionários.",sales
+"Boa noite, quero rescindir o contrato e saber o valor da multa Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. quero agendar uma demonstração do sistema Somos uma empresa de 20 funcionários.,sales
+"Prezados, não entendi os valores cobrados neste mês Podem verificar o meu histórico de pagamentos?",billing
+"Boa tarde, quais são as diferenças entre os planos Podem enviar por e-mail?",sales
+"Prezados, a empresa vai fechar e precisamos cancelar tudo Por favor confirmem por e-mail.",cancellation
+"Pessoal, meu acesso foi suspenso sem aviso",account
+"Boa tarde, o relatório não gera e mostra mensagem de falha Isso está parando a nossa operação.",technical
+"Prezados, estou pagando por um serviço que não recebo Isso é inaceitável.",complaint
+Preciso de ajuda. o técnico não apareceu na visita agendada Espero uma solução definitiva.,complaint
+Gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.,cancellation
+"Por favor, o site está fora do ar para todos aqui da empresa Isso está parando a nossa operação.",technical
+"Boa noite, quero testar o produto antes de assinar Aguardo o contato de um consultor.",sales
+"Boa noite, fui cobrado duas vezes no cartão Segue o número do pedido para conferência.",billing
+"Boa noite, o e-mail corporativo não está sincronizando",technical
+"Olá, decidimos parar de usar o serviço e encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Boa tarde, aparece que meu usuário não tem permissão para acessar o módulo Meu usuário é o mesmo de sempre.",account
+"Não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Olá, o valor do reajuste não foi informado Preciso disso resolvido antes do vencimento.",billing
+"Prezados, queremos ampliar o contrato para outras filiais Somos uma empresa de 20 funcionários.",sales
+"Boa noite, tenho interesse em ser revendedor",sales
+Preciso de ajuda. preciso trocar o e-mail cadastrado,account
+"Prezados, tenho interesse em ser revendedor",sales
+"Por favor, a integração com a API parou de responder O problema começou depois das 14h.",technical
+"Prezados, a mensalidade veio duplicada e quero o estorno Preciso disso resolvido antes do vencimento.",billing
+"Boa tarde, a velocidade da internet está bem abaixo do contratado",technical
+"Pessoal, decidimos parar de usar o serviço e encerrar o contrato Quero saber se existe multa.",cancellation
+"Boa tarde, não recebi a nota fiscal do último pagamento Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, prometeram retorno em 24 horas e ninguém ligou Quero falar com um supervisor.",complaint
+Preciso de ajuda. o aplicativo fecha sozinho ao abrir o relatório Isso está parando a nossa operação.,technical
+Preciso de ajuda. a velocidade da internet está bem abaixo do contratado Isso está parando a nossa operação.,technical
+"Boa noite, desligaram a ligação no meio do atendimento Espero uma solução definitiva.",complaint
+"Bom dia, gostaria de contratar mais licenças Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? por favor não renovem a assinatura anual Quero saber se existe multa.",cancellation
+"Bom dia, o sistema desconecta minha sessão o tempo todo Preciso acessar ainda hoje.",account
+"Boa tarde, o desconto combinado não apareceu no boleto Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, quero receber a cobrança por e-mail Segue o número do pedido para conferência.",billing
+Vou reclamar no Reclame Aqui Quero falar com um supervisor.,complaint
+"Olá, depois da atualização o painel não carrega os gráficos O problema começou depois das 14h.",technical
+"Oi, tudo bem? existe período de teste gratuito Podem enviar por e-mail?",sales
+"Oi, tudo bem? a velocidade da internet está bem abaixo do contratado O problema começou depois das 14h.",technical
+O desconto combinado não apareceu no boleto O comprovante está em anexo.,billing
+"Pessoal, a impressora fiscal não comunica com o sistema Testei em outro computador e acontece o mesmo.",technical
+Preciso de ajuda. vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.,cancellation
+"Por favor, minha conta foi bloqueada depois de várias tentativas",account
+"Oi, tudo bem? quero parcelar a fatura em atraso Segue o número do pedido para conferência.",billing
+"Pessoal, quero cancelar o meu contrato",cancellation
+"Boa noite, quero rescindir o contrato e saber o valor da multa",cancellation
+Preciso de ajuda. quero receber a cobrança por e-mail Preciso disso resolvido antes do vencimento.,billing
+"Olá, o aplicativo trava no celular durante o carregamento",technical
+Preciso de ajuda. a qualidade do serviço piorou muito Isso é inaceitável.,complaint
+Preciso de ajuda. quero rescindir o contrato e saber o valor da multa Quero saber se existe multa.,cancellation
+O aplicativo fecha sozinho ao abrir o relatório Já reiniciei tudo e continua igual.,technical
+"Pessoal, o modem reinicia sozinho e o wi-fi some O problema começou depois das 14h.",technical
+"Por favor, quero parar de ser cobrado e sair do plano Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, nenhuma máquina do escritório abre o sistema Isso está parando a nossa operação.",technical
+"Bom dia, quais são as diferenças entre os planos Somos uma empresa de 20 funcionários.",sales
+Desejo encerrar definitivamente a minha conta Quero saber se existe multa.,cancellation
+"Olá, a cobrança continua vindo depois do pagamento Segue o número do pedido para conferência.",billing
+"Olá, o link de redefinição de senha expirou Preciso acessar ainda hoje.",account
+"Olá, fui ignorado depois de abrir o chamado Isso é inaceitável.",complaint
+Prometeram retorno em 24 horas e ninguém ligou Espero uma solução definitiva.,complaint
+"Pessoal, fui ignorado depois de abrir o chamado Espero uma solução definitiva.",complaint
+"Por favor, estou muito insatisfeito com o atendimento",complaint
+"Boa noite, vamos descontinuar o uso do sistema Quero saber se existe multa.",cancellation
+O valor do reajuste não foi informado,billing
+Preciso de ajuda. solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.,cancellation
+"Bom dia, quero cancelar o meu contrato Quero saber se existe multa.",cancellation
+"Bom dia, vou reclamar no Reclame Aqui",complaint
+"Boa noite, gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.",cancellation
+A impressão de etiquetas parou depois da atualização,technical
+Preciso de ajuda. como faço para cancelar o plano sem multa Quero saber se existe multa.,cancellation
+"Por favor, gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.",cancellation
+"Boa noite, decidimos parar de usar o serviço e encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+Quero parar de ser cobrado e sair do plano Por favor confirmem por e-mail.,cancellation
+"Oi, tudo bem? vamos descontinuar o uso do sistema",cancellation
+"Boa tarde, quero saber o preço do plano empresarial Podem enviar por e-mail?",sales
+"Olá, meu acesso foi suspenso sem aviso",account
+"Prezados, o pagamento no cartão ficou como pendente O comprovante está em anexo.",billing
+"Boa tarde, não quero mais o serviço, por favor cancelem Por favor confirmem por e-mail.",cancellation
+"Olá, quero falar com o gerente sobre o descaso Espero uma solução definitiva.",complaint
+"Boa noite, esqueci a senha e o e-mail de recuperação não chega Meu usuário é o mesmo de sempre.",account
+Preciso de ajuda. vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.,sales
+"Pessoal, mudei para fora da área atendida e quero encerrar Quero saber se existe multa.",cancellation
+"Olá, fui ignorado depois de abrir o chamado Espero uma solução definitiva.",complaint
+"Bom dia, a mensalidade veio duplicada e quero o estorno Segue o número do pedido para conferência.",billing
+"Prezados, mudei para fora da área atendida e quero encerrar Por favor confirmem por e-mail.",cancellation
+"Por favor, o link de redefinição de senha expirou Preciso acessar ainda hoje.",account
+"Pessoal, por favor não renovem a assinatura anual Quero saber se existe multa.",cancellation
+"Boa tarde, preciso trocar o e-mail cadastrado",account
+"Pessoal, esqueci a senha e o e-mail de recuperação não chega Meu usuário é o mesmo de sempre.",account
+"Bom dia, não consigo fazer login na minha conta Preciso acessar ainda hoje.",account
+Preciso de ajuda. a conexão está muito lenta desde ontem O problema começou depois das 14h.,technical
+"Por favor, o aplicativo fecha sozinho ao abrir o relatório Já reiniciei tudo e continua igual.",technical
+"Olá, é um absurdo esperar uma semana por uma resposta Quero falar com um supervisor.",complaint
+"Prezados, quero parar de ser cobrado e sair do plano Quero saber se existe multa.",cancellation
+"Pessoal, a impressora fiscal não comunica com o sistema Já reiniciei tudo e continua igual.",technical
+"Por favor, quais são as diferenças entre os planos Podem enviar por e-mail?",sales
+"Pessoal, a conexão está muito lenta desde ontem O problema começou depois das 14h.",technical
+"Boa noite, vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Por favor, recebi aviso de acesso suspeito na minha conta Meu usuário é o mesmo de sempre.",account
+"Por favor, existe período de teste gratuito Somos uma empresa de 20 funcionários.",sales
+Fui ignorado depois de abrir o chamado Espero uma solução definitiva.,complaint
+"Prezados, quero saber o preço do plano empresarial",sales
+"Prezados, pedi reembolso e o dinheiro não voltou O comprovante está em anexo.",billing
+"Bom dia, não quero mais o serviço, por favor cancelem",cancellation
+"Boa tarde, desligaram a ligação no meio do atendimento",complaint
+"Pessoal, gostaria de contratar o serviço de implantação",sales
+"Oi, tudo bem? não consigo fazer login na minha conta Já tentei pelo aplicativo também.",account
+"Olá, quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, já abri três chamados e ninguém resolveu Quero falar com um supervisor.",complaint
+"Olá, quero parar de ser cobrado e sair do plano",cancellation
+"Bom dia, quero desistir da compra dentro do prazo de sete dias",cancellation
+"Oi, tudo bem? tenho interesse em ser revendedor Aguardo o contato de um consultor.",sales
+Quero cadastrar outra pessoa da equipe para usar a conta Já tentei pelo aplicativo também.,account
+"Olá, a mensalidade veio duplicada e quero o estorno O comprovante está em anexo.",billing
+"Por favor, quero alterar o titular da conta",account
+O atendimento de vocês é péssimo Isso é inaceitável.,complaint
+"Por favor, quero a segunda via do boleto Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. já abri três chamados e ninguém resolveu Espero uma solução definitiva.,complaint
+"Pessoal, quero cadastrar outra pessoa da equipe para usar a conta",account
+"Por favor, a velocidade da internet está bem abaixo do contratado",technical
+"Por favor, preciso mudar a data de vencimento da fatura",billing
+"Bom dia, quais são as diferenças entre os planos Aguardo o contato de um consultor.",sales
+"Prezados, digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.",account
+"Pessoal, quero saber o preço do plano empresarial Somos uma empresa de 20 funcionários.",sales
+"Boa noite, cobraram multa por atraso mas paguei em dia Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? é um absurdo esperar uma semana por uma resposta",complaint
+"Por favor, não consigo fazer login na minha conta Preciso acessar ainda hoje.",account
+Preciso de ajuda. o site está fora do ar para todos aqui da empresa Testei em outro computador e acontece o mesmo.,technical
+"Oi, tudo bem? desejo encerrar definitivamente a minha conta",cancellation
+"Olá, vou reclamar no Reclame Aqui Isso é inaceitável.",complaint
+"Bom dia, perdi o celular com o autenticador de dois fatores Meu usuário é o mesmo de sempre.",account
+"Prezados, o e-mail corporativo não está sincronizando",technical
+"Oi, tudo bem? o link de redefinição de senha expirou Meu usuário é o mesmo de sempre.",account
+"Prezados, quero contratar mais espaço de armazenamento Podem enviar por e-mail?",sales
+"Boa tarde, fui mal atendido na loja",complaint
+"Bom dia, existe período de teste gratuito",sales
+Esqueci a senha e o e-mail de recuperação não chega Já tentei pelo aplicativo também.,account
+"Bom dia, o desconto combinado não apareceu no boleto Podem verificar o meu histórico de pagamentos?",billing
+"Prezados, como faço para cancelar o plano sem multa",cancellation
+"Pessoal, aparece tela branca quando tento exportar o arquivo",technical
+"Por favor, minha conta foi bloqueada depois de várias tentativas Preciso acessar ainda hoje.",account
+Preciso de ajuda. esqueci a senha e o e-mail de recuperação não chega Já tentei pelo aplicativo também.,account
+"Por favor, paguei o boleto e o sistema ainda mostra a conta em aberto O comprovante está em anexo.",billing
+"Olá, o técnico não apareceu na visita agendada",complaint
+"Bom dia, o pix que fiz não foi reconhecido no pagamento Segue o número do pedido para conferência.",billing
+"Prezados, vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+Quero mudar o nome do responsável pelo cadastro Já tentei pelo aplicativo também.,account
+"Por favor, quero alterar o titular da conta Já tentei pelo aplicativo também.",account
+"Por favor, desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+"Por favor, a internet está caindo várias vezes por dia O problema começou depois das 14h.",technical
+"Boa tarde, o webhook parou de enviar as notificações O problema começou depois das 14h.",technical
+Preciso de ajuda. o aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.,technical
+Preciso de ajuda. a cobrança continua vindo depois do pagamento,billing
+"Boa tarde, quero cancelar o meu contrato Aguardo o protocolo do cancelamento.",cancellation
+Quero agendar uma demonstração do sistema Somos uma empresa de 20 funcionários.,sales
+"Bom dia, quero rescindir o contrato e saber o valor da multa",cancellation
+"Por favor, já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.",complaint
+Vocês fazem preço especial para instituições Podem enviar por e-mail?,sales
+Preciso de ajuda. aparece tela branca quando tento exportar o arquivo O problema começou depois das 14h.,technical
+"Olá, prometeram retorno em 24 horas e ninguém ligou Quero falar com um supervisor.",complaint
+"Boa tarde, aparece tela branca quando tento exportar o arquivo Testei em outro computador e acontece o mesmo.",technical
+"Prezados, o relatório não gera e mostra mensagem de falha Testei em outro computador e acontece o mesmo.",technical
+A mensalidade veio duplicada e quero o estorno Podem verificar o meu histórico de pagamentos?,billing
+Preciso de ajuda. recebi aviso de acesso suspeito na minha conta Preciso acessar ainda hoje.,account
+"Olá, vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, vocês fazem preço especial para instituições",sales
+"Oi, tudo bem? nunca fui tão mal tratado por uma empresa Espero uma solução definitiva.",complaint
+Preciso de ajuda. quero falar com o gerente sobre o descaso Espero uma solução definitiva.,complaint
+"Prezados, quero parcelar a fatura em atraso Segue o número do pedido para conferência.",billing
+"Bom dia, o link de redefinição de senha expirou Preciso acessar ainda hoje.",account
+"Por favor, a integração com a API parou de responder Isso está parando a nossa operação.",technical
+"Oi, tudo bem? minha conta foi bloqueada depois de várias tentativas",account
+"Boa tarde, mudei para fora da área atendida e quero encerrar Aguardo o protocolo do cancelamento.",cancellation
+"Por favor, preciso de um orçamento com treinamento da equipe Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, aparece que meu usuário não tem permissão para acessar o módulo Já tentei pelo aplicativo também.",account
+Estou muito insatisfeito com o atendimento Espero uma solução definitiva.,complaint
+Não consigo fazer login na minha conta Já tentei pelo aplicativo também.,account
+"Bom dia, não quero mais o serviço, por favor cancelem Quero saber se existe multa.",cancellation
+"Olá, recebi aviso de acesso suspeito na minha conta Meu usuário é o mesmo de sempre.",account
+"Oi, tudo bem? a sincronização do estoque está travada Isso está parando a nossa operação.",technical
+"Boa tarde, aparece tela branca quando tento exportar o arquivo",technical
+"Por favor, cobraram multa por atraso mas paguei em dia O comprovante está em anexo.",billing
+"Olá, digito a senha correta e o sistema diz que está errada",account
+"Olá, existe período de teste gratuito",sales
+"Boa tarde, o aplicativo trava no celular durante o carregamento O problema começou depois das 14h.",technical
+"Boa tarde, o link de redefinição de senha expirou Preciso acessar ainda hoje.",account
+"Oi, tudo bem? a impressão de etiquetas parou depois da atualização O problema começou depois das 14h.",technical
+"Pessoal, o roteador fica com a luz vermelha piscando Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.",cancellation
+"Prezados, quanto custa o módulo adicional de relatórios Somos uma empresa de 20 funcionários.",sales
+"Prezados, minha sessão expira a cada poucos minutos",account
+"Oi, tudo bem? quero contratar mais espaço de armazenamento Aguardo o contato de um consultor.",sales
+Preciso de ajuda. preciso mudar a data de vencimento da fatura O comprovante está em anexo.,billing
+"Olá, quero saber o preço do plano empresarial Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? minha sessão expira a cada poucos minutos Preciso acessar ainda hoje.",account
+"Boa noite, não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Prezados, quero parar de ser cobrado e sair do plano Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? o e-mail corporativo não está sincronizando",technical
+"Por favor, fui cobrado duas vezes no cartão Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. preciso de uma proposta comercial para cinquenta usuários Aguardo o contato de um consultor.,sales
+"Boa tarde, quero mudar o nome do responsável pelo cadastro Meu usuário é o mesmo de sempre.",account
+"Boa tarde, preciso da nota fiscal com os dados da empresa",billing
+"Olá, aparece tela branca quando tento exportar o arquivo",technical
+"Olá, o e-mail corporativo não está sincronizando",technical
+Preciso de ajuda. a empresa vai fechar e precisamos cancelar tudo Aguardo o protocolo do cancelamento.,cancellation
+"Prezados, quero alterar o titular da conta Já tentei pelo aplicativo também.",account
+"Boa tarde, preciso dar acesso de administrador a um colega Preciso acessar ainda hoje.",account
+"Boa noite, aparece que meu usuário não tem permissão para acessar o módulo Já tentei pelo aplicativo também.",account
+Preciso de ajuda. estou decepcionado com a empresa Espero uma solução definitiva.,complaint
+"Olá, fui mal atendido na loja Quero falar com um supervisor.",complaint
+"Pessoal, preciso mudar a data de vencimento da fatura Podem verificar o meu histórico de pagamentos?",billing
+"Bom dia, estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+Preciso de ajuda. quero a segunda via do boleto O comprovante está em anexo.,billing
+"Pessoal, quanto custa o módulo adicional de relatórios",sales
+Preciso de ajuda. o sistema desconecta minha sessão o tempo todo,account
+"Olá, preciso remover o acesso de um funcionário que saiu Preciso acessar ainda hoje.",account
+"Prezados, não consigo enviar arquivos, dá erro de timeout",technical
+"Boa tarde, mudei para fora da área atendida e quero encerrar",cancellation
+Quero desistir da compra dentro do prazo de sete dias Aguardo o protocolo do cancelamento.,cancellation
+"Oi, tudo bem? nunca fui tão mal tratado por uma empresa Quero falar com um supervisor.",complaint
+"Boa noite, não consigo fazer login na minha conta Preciso acessar ainda hoje.",account
+"Olá, como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+"Prezados, decidimos parar de usar o serviço e encerrar o contrato",cancellation
+"Olá, apareceu uma taxa que eu não reconheço na minha fatura Segue o número do pedido para conferência.",billing
+Quero saber o preço do plano empresarial,sales
+"Por favor, quais são as diferenças entre os planos Aguardo o contato de um consultor.",sales
+"Pessoal, o débito automático não foi feito e agora tem juros Segue o número do pedido para conferência.",billing
+"Por favor, o pix que fiz não foi reconhecido no pagamento",billing
+Preciso de ajuda. já expliquei o mesmo problema para vários atendentes Espero uma solução definitiva.,complaint
+"Oi, tudo bem? o código de verificação em duas etapas não chega no celular",account
+"Prezados, quero rescindir o contrato e saber o valor da multa Por favor confirmem por e-mail.",cancellation
+"Boa noite, gostaria de contratar mais licenças Aguardo o contato de um consultor.",sales
+"Boa tarde, quero a segunda via do boleto O comprovante está em anexo.",billing
+"Bom dia, o pix que fiz não foi reconhecido no pagamento Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+"Olá, não entendi os valores cobrados neste mês Segue o número do pedido para conferência.",billing
+"Boa tarde, vou registrar reclamação no Procon se não resolverem Isso é inaceitável.",complaint
+"Boa noite, preciso de um orçamento com treinamento da equipe Somos uma empresa de 20 funcionários.",sales
+"Olá, aparece tela branca quando tento exportar o arquivo Isso está parando a nossa operação.",technical
+"Boa noite, perdi o celular com o autenticador de dois fatores Já tentei pelo aplicativo também.",account
+"Olá, o técnico não apareceu na visita agendada Quero falar com um supervisor.",complaint
+Preciso de ajuda. preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.,account
+"Bom dia, cobraram multa por atraso mas paguei em dia O comprovante está em anexo.",billing
+Solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.,cancellation
+"Oi, tudo bem? fui cobrado duas vezes no cartão Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? a internet está caindo várias vezes por dia Isso está parando a nossa operação.",technical
+"Bom dia, fui mal atendido na loja",complaint
+"Boa noite, a integração com a API parou de responder Já reiniciei tudo e continua igual.",technical
+"Oi, tudo bem? estou pagando por um serviço que não recebo Isso é inaceitável.",complaint
+"Prezados, quero testar o produto antes de assinar Aguardo o contato de um consultor.",sales
+"Olá, preciso mudar a data de vencimento da fatura Segue o número do pedido para conferência.",billing
+"Boa tarde, a qualidade do serviço piorou muito Espero uma solução definitiva.",complaint
+O roteador fica com a luz vermelha piscando Testei em outro computador e acontece o mesmo.,technical
+"Por favor, o relatório não gera e mostra mensagem de falha Isso está parando a nossa operação.",technical
+"Boa noite, o desconto combinado não apareceu no boleto Preciso disso resolvido antes do vencimento.",billing
+Quero falar com o gerente sobre o descaso,complaint
+"Olá, quero fazer upgrade do meu plano",sales
+"Pessoal, vou registrar reclamação no Procon se não resolverem Espero uma solução definitiva.",complaint
+Digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.,account
+"Oi, tudo bem? recebi aviso de acesso suspeito na minha conta",account
+"Bom dia, a empresa vai fechar e precisamos cancelar tudo",cancellation
+"Boa noite, a conexão está muito lenta desde ontem Testei em outro computador e acontece o mesmo.",technical
+O sistema mostra erro 500 quando salvo um pedido O problema começou depois das 14h.,technical
+"Boa noite, não consigo enviar arquivos, dá erro de timeout Testei em outro computador e acontece o mesmo.",technical
+Depois da atualização o painel não carrega os gráficos,technical
+"Pessoal, o e-mail corporativo não está sincronizando Já reiniciei tudo e continua igual.",technical
+Preciso de ajuda. o aplicativo trava no celular durante o carregamento,technical
+"Olá, o site está fora do ar para todos aqui da empresa O problema começou depois das 14h.",technical
+"Boa noite, não entendi os valores cobrados neste mês Preciso disso resolvido antes do vencimento.",billing
+"Pessoal, quero falar com o gerente sobre o descaso",complaint
+"Oi, tudo bem? não entendi os valores cobrados neste mês Segue o número do pedido para conferência.",billing
+"Boa noite, gostaria de contratar mais licenças Podem enviar por e-mail?",sales
+"Boa noite, preciso da nota fiscal com os dados da empresa",billing
+"Prezados, aparece tela branca quando tento exportar o arquivo",technical
+"Por favor, o aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.",technical
+"Prezados, quero cancelar o meu contrato Aguardo o protocolo do cancelamento.",cancellation
+"Boa tarde, quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.",account
+"Boa tarde, desejo encerrar definitivamente a minha conta",cancellation
+"Oi, tudo bem? o técnico não apareceu na visita agendada Isso é inaceitável.",complaint
+Preciso de ajuda. quero mudar o nome do responsável pelo cadastro Preciso acessar ainda hoje.,account
+"Boa tarde, o pagamento no cartão ficou como pendente O comprovante está em anexo.",billing
+"Oi, tudo bem? já abri três chamados e ninguém resolveu Isso é inaceitável.",complaint
+"Olá, vocês têm desconto para pagamento anual Podem enviar por e-mail?",sales
+"Olá, meu acesso foi suspenso sem aviso Preciso acessar ainda hoje.",account
+"Pessoal, como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? mudei para fora da área atendida e quero encerrar Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. quero saber o preço do plano empresarial Somos uma empresa de 20 funcionários.,sales
+Preciso de ajuda. já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.,complaint
+"Boa noite, o código de verificação em duas etapas não chega no celular Preciso acessar ainda hoje.",account
+"Prezados, quero rescindir o contrato e saber o valor da multa",cancellation
+"Prezados, queremos ampliar o contrato para outras filiais Podem enviar por e-mail?",sales
+"Bom dia, como faço para cancelar o plano sem multa Aguardo o protocolo do cancelamento.",cancellation
+Quais são as diferenças entre os planos Podem enviar por e-mail?,sales
+Preciso de ajuda. vou mudar de cidade e preciso encerrar o contrato,cancellation
+"Prezados, pedi reembolso e o dinheiro não voltou Preciso disso resolvido antes do vencimento.",billing
+"Prezados, quero testar o produto antes de assinar Somos uma empresa de 20 funcionários.",sales
+"Olá, gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. quero a segunda via do boleto Segue o número do pedido para conferência.,billing
+Preciso de ajuda. a integração com a API parou de responder O problema começou depois das 14h.,technical
+"Boa tarde, quero fazer upgrade do meu plano",sales
+"Pessoal, a empresa vai fechar e precisamos cancelar tudo",cancellation
+"Oi, tudo bem? recebi aviso de acesso suspeito na minha conta Meu usuário é o mesmo de sempre.",account
+Preciso de ajuda. o aplicativo trava no celular durante o carregamento O problema começou depois das 14h.,technical
+"Olá, a empresa vai fechar e precisamos cancelar tudo",cancellation
+Preciso de ajuda. desejo encerrar definitivamente a minha conta,cancellation
+"Bom dia, aparece tela branca quando tento exportar o arquivo",technical
+"Prezados, prometeram retorno em 24 horas e ninguém ligou Isso é inaceitável.",complaint
+"Bom dia, meu acesso foi suspenso sem aviso Preciso acessar ainda hoje.",account
+"Oi, tudo bem? é um absurdo esperar uma semana por uma resposta Quero falar com um supervisor.",complaint
+"Por favor, quero desistir da compra dentro do prazo de sete dias Quero saber se existe multa.",cancellation
+Preciso de ajuda. pedi reembolso e o dinheiro não voltou Podem verificar o meu histórico de pagamentos?,billing
+"Oi, tudo bem? o atendente foi grosseiro comigo Espero uma solução definitiva.",complaint
+O modem reinicia sozinho e o wi-fi some Testei em outro computador e acontece o mesmo.,technical
+"Boa noite, quais são as diferenças entre os planos Somos uma empresa de 20 funcionários.",sales
+"Pessoal, estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+"Bom dia, quero alterar o titular da conta Meu usuário é o mesmo de sempre.",account
+Preciso de ajuda. a fatura deste mês veio com valor maior que o contratado Segue o número do pedido para conferência.,billing
+"Pessoal, perdi o celular com o autenticador de dois fatores",account
+"Boa tarde, quero falar com o gerente sobre o descaso",complaint
+"Olá, não quero mais o serviço, por favor cancelem",cancellation
+Preciso de ajuda. quero cadastrar outra pessoa da equipe para usar a conta Já tentei pelo aplicativo também.,account
+Preciso de ajuda. quero parcelar a fatura em atraso Segue o número do pedido para conferência.,billing
+"Por favor, o roteador fica com a luz vermelha piscando O problema começou depois das 14h.",technical
+"Boa noite, quero cancelar o meu contrato Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? o aplicativo fecha sozinho ao abrir o relatório Testei em outro computador e acontece o mesmo.",technical
+"Boa tarde, o webhook parou de enviar as notificações Já reiniciei tudo e continua igual.",technical
+"Boa tarde, quero parcelar a fatura em atraso O comprovante está em anexo.",billing
+"Oi, tudo bem? quero falar com o gerente sobre o descaso Quero falar com um supervisor.",complaint
+"Olá, preciso da nota fiscal com os dados da empresa Preciso disso resolvido antes do vencimento.",billing
+"Olá, preciso de uma proposta comercial para cinquenta usuários Somos uma empresa de 20 funcionários.",sales
+"Pessoal, fui ignorado depois de abrir o chamado Quero falar com um supervisor.",complaint
+"Boa noite, o desconto combinado não apareceu no boleto",billing
+"Boa tarde, a impressão de etiquetas parou depois da atualização Isso está parando a nossa operação.",technical
+"Boa tarde, solicito o cancelamento e a devolução proporcional Quero saber se existe multa.",cancellation
+"Oi, tudo bem? quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? vou reclamar no Reclame Aqui",complaint
+"Pessoal, vocês atendem a minha região Aguardo o contato de um consultor.",sales
+"Boa noite, o link de redefinição de senha expirou Meu usuário é o mesmo de sempre.",account
+Nunca fui tão mal tratado por uma empresa Quero falar com um supervisor.,complaint
+"Por favor, não quero mais o serviço, por favor cancelem",cancellation
+"Oi, tudo bem? preciso de um orçamento com treinamento da equipe Podem enviar por e-mail?",sales
+"Oi, tudo bem? quero cancelar o meu contrato Quero saber se existe multa.",cancellation
+"Boa tarde, quero saber o preço do plano empresarial Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? fui mal atendido na loja Espero uma solução definitiva.",complaint
+"Oi, tudo bem? o aplicativo fecha sozinho ao abrir o relatório",technical
+"Prezados, quero parcelar a fatura em atraso",billing
+"Olá, nenhuma máquina do escritório abre o sistema Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? como faço para cancelar o plano sem multa Quero saber se existe multa.",cancellation
+"Boa noite, é um absurdo esperar uma semana por uma resposta",complaint
+"Boa tarde, a empresa vai fechar e precisamos cancelar tudo",cancellation
+"Bom dia, a impressora fiscal não comunica com o sistema Testei em outro computador e acontece o mesmo.",technical
+"Boa tarde, existe período de teste gratuito Podem enviar por e-mail?",sales
+"Pessoal, vamos descontinuar o uso do sistema Quero saber se existe multa.",cancellation
+"Por favor, a cobrança continua vindo depois do pagamento O comprovante está em anexo.",billing
+Preciso de ajuda. o técnico não apareceu na visita agendada,complaint
+"Bom dia, o roteador fica com a luz vermelha piscando",technical
+"Oi, tudo bem? desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+Quero parcelar a fatura em atraso,billing
+Preciso mudar a data de vencimento da fatura O comprovante está em anexo.,billing
+"Bom dia, gostaria de contratar o serviço de implantação",sales
+O técnico não apareceu na visita agendada Espero uma solução definitiva.,complaint
+"Boa noite, vocês fazem preço especial para instituições Somos uma empresa de 20 funcionários.",sales
+"Olá, recebi aviso de acesso suspeito na minha conta Já tentei pelo aplicativo também.",account
+Solicito o cancelamento e a devolução proporcional Quero saber se existe multa.,cancellation
+Preciso de ajuda. quero a segunda via do boleto,billing
+Quero contratar mais espaço de armazenamento Aguardo o contato de um consultor.,sales
+"Bom dia, estou pagando por um serviço que não recebo Quero falar com um supervisor.",complaint
+"Boa tarde, paguei o boleto e o sistema ainda mostra a conta em aberto Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, estou muito insatisfeito com o atendimento Espero uma solução definitiva.",complaint
+"Prezados, existe período de teste gratuito Somos uma empresa de 20 funcionários.",sales
+"Por favor, o e-mail corporativo não está sincronizando Isso está parando a nossa operação.",technical
+"Bom dia, quero falar com o gerente sobre o descaso",complaint
+"Por favor, fui cobrado duas vezes no cartão",billing
+Preciso de ajuda. não entendi os valores cobrados neste mês O comprovante está em anexo.,billing
+"Boa tarde, a fatura deste mês veio com valor maior que o contratado",billing
+"Bom dia, quero parar de ser cobrado e sair do plano",cancellation
+Paguei o boleto e o sistema ainda mostra a conta em aberto Preciso disso resolvido antes do vencimento.,billing
+"Por favor, quero falar com o gerente sobre o descaso Espero uma solução definitiva.",complaint
+"Olá, a conexão está muito lenta desde ontem Isso está parando a nossa operação.",technical
+"Boa noite, desejo encerrar definitivamente a minha conta Por favor confirmem por e-mail.",cancellation
+"Por favor, quero agendar uma demonstração do sistema",sales
+Preciso de ajuda. tenho interesse em ser revendedor,sales
+"Bom dia, a empresa vai fechar e precisamos cancelar tudo Quero saber se existe multa.",cancellation
+"Olá, a empresa vai fechar e precisamos cancelar tudo Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. a empresa vai fechar e precisamos cancelar tudo Quero saber se existe multa.,cancellation
+"Boa noite, esqueci a senha e o e-mail de recuperação não chega Já tentei pelo aplicativo também.",account
+"Boa noite, quero testar o produto antes de assinar",sales
+"Prezados, o aplicativo trava no celular durante o carregamento",technical
+"Boa noite, a empresa vai fechar e precisamos cancelar tudo",cancellation
+Fui mal atendido na loja,complaint
+"Por favor, quero fazer upgrade do meu plano Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, queremos ampliar o contrato para outras filiais Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? quero rescindir o contrato e saber o valor da multa Por favor confirmem por e-mail.",cancellation
+"Boa tarde, quero agendar uma demonstração do sistema Aguardo o contato de um consultor.",sales
+"Prezados, a empresa vai fechar e precisamos cancelar tudo",cancellation
+"Oi, tudo bem? fui cobrado duas vezes no cartão Segue o número do pedido para conferência.",billing
+"Boa noite, a mensalidade veio duplicada e quero o estorno O comprovante está em anexo.",billing
+"Boa tarde, vou registrar reclamação no Procon se não resolverem Espero uma solução definitiva.",complaint
+Não entendi os valores cobrados neste mês Preciso disso resolvido antes do vencimento.,billing
+"Por favor, como faço para cancelar o plano sem multa",cancellation
+"Boa noite, como faço para cancelar o plano sem multa Aguardo o protocolo do cancelamento.",cancellation
+"Prezados, quero falar com o gerente sobre o descaso Isso é inaceitável.",complaint
+"Boa tarde, o valor do reajuste não foi informado Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. quais são as diferenças entre os planos,sales
+"Bom dia, o valor do reajuste não foi informado O comprovante está em anexo.",billing
+O débito automático não foi feito e agora tem juros O comprovante está em anexo.,billing
+"Boa noite, não entendi os valores cobrados neste mês Segue o número do pedido para conferência.",billing
+"Por favor, já expliquei o mesmo problema para vários atendentes Isso é inaceitável.",complaint
+"Boa noite, não consigo enviar arquivos, dá erro de timeout Isso está parando a nossa operação.",technical
+"Olá, quero receber a cobrança por e-mail Preciso disso resolvido antes do vencimento.",billing
+"Pessoal, vocês atendem a minha região",sales
+"Bom dia, nunca fui tão mal tratado por uma empresa",complaint
+Preciso de ajuda. preciso mudar a data de vencimento da fatura Podem verificar o meu histórico de pagamentos?,billing
+"Prezados, o atendimento de vocês é péssimo Quero falar com um supervisor.",complaint
+Quero adicionar um novo usuário para minha equipe Já tentei pelo aplicativo também.,account
+"Olá, o aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.",technical
+"Bom dia, vou registrar reclamação no Procon se não resolverem",complaint
+"Por favor, recebi aviso de acesso suspeito na minha conta Preciso acessar ainda hoje.",account
+"Bom dia, vou mudar de cidade e preciso encerrar o contrato Quero saber se existe multa.",cancellation
+"Por favor, preciso de uma proposta comercial para cinquenta usuários",sales
+"Pessoal, vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+"Pessoal, preciso mudar a data de vencimento da fatura O comprovante está em anexo.",billing
+"Por favor, depois da atualização o painel não carrega os gráficos O problema começou depois das 14h.",technical
+Quero a segunda via do boleto Podem verificar o meu histórico de pagamentos?,billing
+"Oi, tudo bem? quero testar o produto antes de assinar Aguardo o contato de um consultor.",sales
+Preciso de ajuda. recebi aviso de acesso suspeito na minha conta,account
+O pix que fiz não foi reconhecido no pagamento,billing
+"Oi, tudo bem? o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+"Oi, tudo bem? a conexão está muito lenta desde ontem O problema começou depois das 14h.",technical
+"Prezados, quero adicionar um novo usuário para minha equipe",account
+A velocidade da internet está bem abaixo do contratado Já reiniciei tudo e continua igual.,technical
+"Prezados, preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+Já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.,complaint
+"Olá, o débito automático não foi feito e agora tem juros Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, quero rescindir o contrato e saber o valor da multa Quero saber se existe multa.",cancellation
+"Boa tarde, quero parcelar a fatura em atraso",billing
+"Boa tarde, gostaria de encerrar a assinatura no fim do mês Quero saber se existe multa.",cancellation
+Preciso mudar a data de vencimento da fatura Segue o número do pedido para conferência.,billing
+"Por favor, já abri três chamados e ninguém resolveu",complaint
+"Oi, tudo bem? depois da atualização o painel não carrega os gráficos Testei em outro computador e acontece o mesmo.",technical
+Preciso de ajuda. vocês têm desconto para pagamento anual Podem enviar por e-mail?,sales
+Depois da atualização o painel não carrega os gráficos O problema começou depois das 14h.,technical
+"Boa noite, o atendente foi grosseiro comigo",complaint
+"Boa noite, já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.",complaint
+Preciso de ajuda. quero fazer upgrade do meu plano Somos uma empresa de 20 funcionários.,sales
+"Bom dia, gostaria de contratar mais licenças Podem enviar por e-mail?",sales
+"Boa tarde, o valor do reajuste não foi informado Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, prometeram retorno em 24 horas e ninguém ligou Espero uma solução definitiva.",complaint
+"Bom dia, o roteador fica com a luz vermelha piscando Já reiniciei tudo e continua igual.",technical
+"Olá, vou mudar de cidade e preciso encerrar o contrato Por favor confirmem por e-mail.",cancellation
+"Boa noite, preciso trocar o e-mail cadastrado",account
+"Prezados, a cobrança continua vindo depois do pagamento",billing
+"Pessoal, digito a senha correta e o sistema diz que está errada",account
+"Por favor, desligaram a ligação no meio do atendimento Isso é inaceitável.",complaint
+"Por favor, a cobrança continua vindo depois do pagamento Preciso disso resolvido antes do vencimento.",billing
+Desejo encerrar definitivamente a minha conta Aguardo o protocolo do cancelamento.,cancellation
+"Olá, queremos ampliar o contrato para outras filiais Podem enviar por e-mail?",sales
+"Olá, preciso dar acesso de administrador a um colega Preciso acessar ainda hoje.",account
+O relatório não gera e mostra mensagem de falha O problema começou depois das 14h.,technical
+"Por favor, existe período de teste gratuito Aguardo o contato de um consultor.",sales
+Preciso de ajuda. quero contratar mais espaço de armazenamento Aguardo o contato de um consultor.,sales
+"Pessoal, a fatura deste mês veio com valor maior que o contratado Segue o número do pedido para conferência.",billing
+"Por favor, é um absurdo esperar uma semana por uma resposta",complaint
+"Prezados, apareceu uma taxa que eu não reconheço na minha fatura O comprovante está em anexo.",billing
+"Boa noite, quero cancelar o meu contrato Quero saber se existe multa.",cancellation
+"Por favor, preciso da nota fiscal com os dados da empresa Preciso disso resolvido antes do vencimento.",billing
+A impressora fiscal não comunica com o sistema,technical
+Quero a segunda via do boleto Preciso disso resolvido antes do vencimento.,billing
+"Olá, o atendente foi grosseiro comigo Espero uma solução definitiva.",complaint
+"Por favor, o webhook parou de enviar as notificações",technical
+"Prezados, preciso dar acesso de administrador a um colega Meu usuário é o mesmo de sempre.",account
+"Boa noite, a velocidade da internet está bem abaixo do contratado Já reiniciei tudo e continua igual.",technical
+Preciso de ajuda. quero fazer upgrade do meu plano Aguardo o contato de um consultor.,sales
+"Prezados, fui mal atendido na loja Isso é inaceitável.",complaint
+"Boa tarde, fui mal atendido na loja Espero uma solução definitiva.",complaint
+"Prezados, o e-mail corporativo não está sincronizando O problema começou depois das 14h.",technical
+"Pessoal, a sincronização do estoque está travada Isso está parando a nossa operação.",technical
+"Boa tarde, apareceu uma taxa que eu não reconheço na minha fatura",billing
+"Prezados, quero adicionar um novo usuário para minha equipe Já tentei pelo aplicativo também.",account
+"Por favor, vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+Preciso de ajuda. como faço para cancelar o plano sem multa Por favor confirmem por e-mail.,cancellation
+"Boa tarde, estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+"Prezados, o pix que fiz não foi reconhecido no pagamento Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? preciso mudar a data de vencimento da fatura Segue o número do pedido para conferência.",billing
+"Boa tarde, a conexão está muito lenta desde ontem Isso está parando a nossa operação.",technical
+"Prezados, o link de redefinição de senha expirou",account
+"Bom dia, por favor não renovem a assinatura anual Quero saber se existe multa.",cancellation
+Preciso de ajuda. a sincronização do estoque está travada Já reiniciei tudo e continua igual.,technical
+"Bom dia, estou muito insatisfeito com o atendimento",complaint
+"Olá, quero rescindir o contrato e saber o valor da multa Quero saber se existe multa.",cancellation
+"Bom dia, quero receber a cobrança por e-mail",billing
+"Pessoal, vamos descontinuar o uso do sistema",cancellation
+"Oi, tudo bem? o certificado do site dá erro no navegador Testei em outro computador e acontece o mesmo.",technical
+A fatura deste mês veio com valor maior que o contratado Preciso disso resolvido antes do vencimento.,billing
+"Bom dia, desejo encerrar definitivamente a minha conta Por favor confirmem por e-mail.",cancellation
+"Por favor, quero receber a cobrança por e-mail",billing
+"Por favor, minha conta foi bloqueada depois de várias tentativas Meu usuário é o mesmo de sempre.",account
+"Prezados, a mensalidade veio duplicada e quero o estorno",billing
+"Oi, tudo bem? a fatura deste mês veio com valor maior que o contratado O comprovante está em anexo.",billing
+Preciso de ajuda. o link de redefinição de senha expirou,account
+"Boa tarde, solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.",cancellation
+"Olá, o e-mail corporativo não está sincronizando Já reiniciei tudo e continua igual.",technical
+"Olá, preciso mudar a data de vencimento da fatura Preciso disso resolvido antes do vencimento.",billing
+"Olá, o aplicativo trava no celular durante o carregamento O problema começou depois das 14h.",technical
+"Por favor, desejo encerrar definitivamente a minha conta Por favor confirmem por e-mail.",cancellation
+O roteador fica com a luz vermelha piscando Já reiniciei tudo e continua igual.,technical
+"Por favor, o pagamento no cartão ficou como pendente",billing
+"Pessoal, estou muito insatisfeito com o atendimento Quero falar com um supervisor.",complaint
+"Prezados, digito a senha correta e o sistema diz que está errada",account
+"Bom dia, quero parcelar a fatura em atraso",billing
+"Oi, tudo bem? queremos ampliar o contrato para outras filiais Podem enviar por e-mail?",sales
+"Boa tarde, o aplicativo fecha sozinho ao abrir o relatório Testei em outro computador e acontece o mesmo.",technical
+"Pessoal, aparece tela branca quando tento exportar o arquivo O problema começou depois das 14h.",technical
+"Boa tarde, o roteador fica com a luz vermelha piscando",technical
+"Oi, tudo bem? quero cadastrar outra pessoa da equipe para usar a conta",account
+Vocês têm desconto para pagamento anual Aguardo o contato de um consultor.,sales
+"Bom dia, recebi aviso de acesso suspeito na minha conta Já tentei pelo aplicativo também.",account
+Preciso de ajuda. quero parar de ser cobrado e sair do plano,cancellation
+"Prezados, a conexão está muito lenta desde ontem Já reiniciei tudo e continua igual.",technical
+"Pessoal, quero desistir da compra dentro do prazo de sete dias Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? quanto custa o módulo adicional de relatórios",sales
+Preciso de ajuda. solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.,cancellation
+Quero mudar o nome do responsável pelo cadastro,account
+Preciso de ajuda. quero testar o produto antes de assinar Podem enviar por e-mail?,sales
+"Pessoal, aparece tela branca quando tento exportar o arquivo Isso está parando a nossa operação.",technical
+"Boa tarde, depois da atualização o painel não carrega os gráficos Testei em outro computador e acontece o mesmo.",technical
+"Boa tarde, a internet está caindo várias vezes por dia O problema começou depois das 14h.",technical
+"Boa noite, esqueci a senha e o e-mail de recuperação não chega Preciso acessar ainda hoje.",account
+"Boa tarde, nunca fui tão mal tratado por uma empresa Espero uma solução definitiva.",complaint
+Preciso de ajuda. estou muito insatisfeito com o atendimento Espero uma solução definitiva.,complaint
+"Prezados, quero desistir da compra dentro do prazo de sete dias",cancellation
+"Por favor, a sincronização do estoque está travada Isso está parando a nossa operação.",technical
+O valor do reajuste não foi informado Podem verificar o meu histórico de pagamentos?,billing
+Preciso de ajuda. o relatório não gera e mostra mensagem de falha Testei em outro computador e acontece o mesmo.,technical
+"Oi, tudo bem? vocês têm desconto para pagamento anual Aguardo o contato de um consultor.",sales
+Preciso de ajuda. queremos ampliar o contrato para outras filiais Podem enviar por e-mail?,sales
+"Por favor, gostaria de contratar mais licenças",sales
+"Olá, quero agendar uma demonstração do sistema Podem enviar por e-mail?",sales
+"Prezados, quero mudar o nome do responsável pelo cadastro Preciso acessar ainda hoje.",account
+"Por favor, preciso dar acesso de administrador a um colega Meu usuário é o mesmo de sempre.",account
+"Boa tarde, preciso da nota fiscal com os dados da empresa O comprovante está em anexo.",billing
+"Olá, nenhuma máquina do escritório abre o sistema",technical
+"Boa tarde, o valor do reajuste não foi informado Segue o número do pedido para conferência.",billing
+"Pessoal, vou reclamar no Reclame Aqui Isso é inaceitável.",complaint
+"Prezados, pedi reembolso e o dinheiro não voltou",billing
+"Prezados, quero falar com o gerente sobre o descaso Quero falar com um supervisor.",complaint
+"Olá, vou registrar reclamação no Procon se não resolverem",complaint
+"Pessoal, o técnico não apareceu na visita agendada Isso é inaceitável.",complaint
+"Oi, tudo bem? preciso mudar a data de vencimento da fatura Preciso disso resolvido antes do vencimento.",billing
+"Boa noite, estou muito insatisfeito com o atendimento Isso é inaceitável.",complaint
+"Pessoal, fui mal atendido na loja Espero uma solução definitiva.",complaint
+Preciso de ajuda. a impressão de etiquetas parou depois da atualização,technical
+"Olá, nunca fui tão mal tratado por uma empresa Espero uma solução definitiva.",complaint
+"Boa noite, preciso remover o acesso de um funcionário que saiu Meu usuário é o mesmo de sempre.",account
+Perdi o celular com o autenticador de dois fatores Já tentei pelo aplicativo também.,account
+"Boa noite, nunca fui tão mal tratado por uma empresa Isso é inaceitável.",complaint
+O e-mail corporativo não está sincronizando Isso está parando a nossa operação.,technical
+Preciso de ajuda. meu acesso foi suspenso sem aviso,account
+"Prezados, paguei o boleto e o sistema ainda mostra a conta em aberto Podem verificar o meu histórico de pagamentos?",billing
+Desligaram a ligação no meio do atendimento Quero falar com um supervisor.,complaint
+"Pessoal, perdi o celular com o autenticador de dois fatores Já tentei pelo aplicativo também.",account
+"Boa noite, o código de verificação em duas etapas não chega no celular Meu usuário é o mesmo de sempre.",account
+"Pessoal, recebi aviso de acesso suspeito na minha conta Preciso acessar ainda hoje.",account
+"Oi, tudo bem? o roteador fica com a luz vermelha piscando",technical
+"Boa tarde, quero fazer upgrade do meu plano Podem enviar por e-mail?",sales
+"Olá, o desconto combinado não apareceu no boleto Segue o número do pedido para conferência.",billing
+"Olá, o relatório não gera e mostra mensagem de falha O problema começou depois das 14h.",technical
+"Prezados, o débito automático não foi feito e agora tem juros Segue o número do pedido para conferência.",billing
+"Bom dia, o relatório não gera e mostra mensagem de falha Testei em outro computador e acontece o mesmo.",technical
+"Boa noite, quero fazer upgrade do meu plano",sales
+"Boa noite, quanto custa o módulo adicional de relatórios Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? a velocidade da internet está bem abaixo do contratado Testei em outro computador e acontece o mesmo.",technical
+Preciso de ajuda. estou pagando por um serviço que não recebo Quero falar com um supervisor.,complaint
+"Oi, tudo bem? vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+"Olá, fui mal atendido na loja Espero uma solução definitiva.",complaint
+"Por favor, quero cancelar o meu contrato Aguardo o protocolo do cancelamento.",cancellation
+Fui ignorado depois de abrir o chamado Quero falar com um supervisor.,complaint
+"Prezados, quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.",account
+Vou registrar reclamação no Procon se não resolverem,complaint
+"Prezados, o desconto combinado não apareceu no boleto Preciso disso resolvido antes do vencimento.",billing
+"Bom dia, vamos descontinuar o uso do sistema Por favor confirmem por e-mail.",cancellation
+A impressão de etiquetas parou depois da atualização Já reiniciei tudo e continua igual.,technical
+"Prezados, a qualidade do serviço piorou muito Espero uma solução definitiva.",complaint
+"Boa tarde, quero alterar o titular da conta Já tentei pelo aplicativo também.",account
+Preciso de ajuda. o aplicativo fecha sozinho ao abrir o relatório O problema começou depois das 14h.,technical
+Preciso de ajuda. nenhuma máquina do escritório abre o sistema Isso está parando a nossa operação.,technical
+Quero desistir da compra dentro do prazo de sete dias,cancellation
+"Prezados, o código de verificação em duas etapas não chega no celular Meu usuário é o mesmo de sempre.",account
+"Pessoal, quero receber a cobrança por e-mail Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. por favor não renovem a assinatura anual Quero saber se existe multa.,cancellation
+"Prezados, aparece tela branca quando tento exportar o arquivo O problema começou depois das 14h.",technical
+"Oi, tudo bem? quero parar de ser cobrado e sair do plano",cancellation
+"Pessoal, quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?",billing
+A mensalidade veio duplicada e quero o estorno,billing
+Preciso de ajuda. quero cadastrar outra pessoa da equipe para usar a conta Meu usuário é o mesmo de sempre.,account
+"Olá, quero a segunda via do boleto",billing
+"Bom dia, queremos ampliar o contrato para outras filiais",sales
+"Bom dia, aparece que meu usuário não tem permissão para acessar o módulo Meu usuário é o mesmo de sempre.",account
+"Prezados, nunca fui tão mal tratado por uma empresa",complaint
+Estou pagando por um serviço que não recebo Quero falar com um supervisor.,complaint
+O sistema mostra erro 500 quando salvo um pedido Testei em outro computador e acontece o mesmo.,technical
+"Oi, tudo bem? queremos ampliar o contrato para outras filiais Aguardo o contato de um consultor.",sales
+"Prezados, o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+Preciso de ajuda. não recebi a nota fiscal do último pagamento Preciso disso resolvido antes do vencimento.,billing
+"Olá, não recebi a nota fiscal do último pagamento",billing
+Preciso de ajuda. quero mudar o nome do responsável pelo cadastro,account
+"Pessoal, não recebi a nota fiscal do último pagamento O comprovante está em anexo.",billing
+Preciso de ajuda. quanto custa o módulo adicional de relatórios Somos uma empresa de 20 funcionários.,sales
+"Pessoal, quero agendar uma demonstração do sistema Somos uma empresa de 20 funcionários.",sales
+"Bom dia, quais são as diferenças entre os planos Podem enviar por e-mail?",sales
+"Por favor, vou mudar de cidade e preciso encerrar o contrato Quero saber se existe multa.",cancellation
+"Oi, tudo bem? o sistema desconecta minha sessão o tempo todo Já tentei pelo aplicativo também.",account
+"Pessoal, o débito automático não foi feito e agora tem juros Podem verificar o meu histórico de pagamentos?",billing
+"Olá, vocês atendem a minha região Somos uma empresa de 20 funcionários.",sales
+"Bom dia, perdi o celular com o autenticador de dois fatores Já tentei pelo aplicativo também.",account
+"Por favor, apareceu uma taxa que eu não reconheço na minha fatura",billing
+"Oi, tudo bem? não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, preciso mudar a data de vencimento da fatura Preciso disso resolvido antes do vencimento.",billing
+"Oi, tudo bem? quero saber o preço do plano empresarial Podem enviar por e-mail?",sales
+"Por favor, nenhuma máquina do escritório abre o sistema Isso está parando a nossa operação.",technical
+"Olá, quero mudar o nome do responsável pelo cadastro",account
+"Boa noite, gostaria de contratar o serviço de implantação Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? o atendente foi grosseiro comigo Quero falar com um supervisor.",complaint
+"Boa noite, a impressão de etiquetas parou depois da atualização Já reiniciei tudo e continua igual.",technical
+O sistema desconecta minha sessão o tempo todo,account
+"Boa tarde, cobraram multa por atraso mas paguei em dia Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? aparece que meu usuário não tem permissão para acessar o módulo Já tentei pelo aplicativo também.",account
+"Pessoal, existe período de teste gratuito Aguardo o contato de um consultor.",sales
+"Bom dia, quero saber o preço do plano empresarial",sales
+Preciso de ajuda. gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.,cancellation
+"Bom dia, o desconto combinado não apareceu no boleto",billing
+"Prezados, a qualidade do serviço piorou muito Quero falar com um supervisor.",complaint
+"Pessoal, quero desistir da compra dentro do prazo de sete dias",cancellation
+"Oi, tudo bem? quero parcelar a fatura em atraso Preciso disso resolvido antes do vencimento.",billing
+"Pessoal, quero fazer upgrade do meu plano",sales
+Preciso de ajuda. a impressão de etiquetas parou depois da atualização Isso está parando a nossa operação.,technical
+"Pessoal, fui ignorado depois de abrir o chamado Isso é inaceitável.",complaint
+O link de redefinição de senha expirou Preciso acessar ainda hoje.,account
+"Pessoal, queremos ampliar o contrato para outras filiais Aguardo o contato de um consultor.",sales
+"Boa tarde, o modem reinicia sozinho e o wi-fi some",technical
+"Bom dia, quero mudar o nome do responsável pelo cadastro",account
+"Olá, preciso de uma proposta comercial para cinquenta usuários",sales
+"Olá, decidimos parar de usar o serviço e encerrar o contrato Por favor confirmem por e-mail.",cancellation
+"Pessoal, existe período de teste gratuito",sales
+"Prezados, quero cadastrar outra pessoa da equipe para usar a conta",account
+"Pessoal, quero desistir da compra dentro do prazo de sete dias Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. o valor do reajuste não foi informado Segue o número do pedido para conferência.,billing
+"Bom dia, quero cancelar o meu contrato Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+"Por favor, decidimos parar de usar o serviço e encerrar o contrato",cancellation
+"Boa noite, o webhook parou de enviar as notificações Isso está parando a nossa operação.",technical
+"Boa noite, existe período de teste gratuito",sales
+"Bom dia, digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.",account
+"Boa tarde, quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? nunca fui tão mal tratado por uma empresa",complaint
+"Boa noite, o técnico não apareceu na visita agendada",complaint
+"Não consigo enviar arquivos, dá erro de timeout O problema começou depois das 14h.",technical
+O relatório não gera e mostra mensagem de falha,technical
+"Boa noite, o e-mail corporativo não está sincronizando Já reiniciei tudo e continua igual.",technical
+"Prezados, o aplicativo fecha sozinho ao abrir o relatório Isso está parando a nossa operação.",technical
+"Oi, tudo bem? vocês fazem preço especial para instituições Podem enviar por e-mail?",sales
+"Bom dia, meu acesso foi suspenso sem aviso",account
+"Bom dia, quanto custa o módulo adicional de relatórios",sales
+"Boa tarde, o aplicativo trava no celular durante o carregamento Testei em outro computador e acontece o mesmo.",technical
+"Boa tarde, o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+Quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.,account
+"Por favor, cobraram multa por atraso mas paguei em dia Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? quero a segunda via do boleto Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, a qualidade do serviço piorou muito Isso é inaceitável.",complaint
+"Prezados, quero cadastrar outra pessoa da equipe para usar a conta Preciso acessar ainda hoje.",account
+Preciso de ajuda. depois da atualização o painel não carrega os gráficos,technical
+Preciso de ajuda. preciso de um orçamento com treinamento da equipe,sales
+"Por favor, aparece tela branca quando tento exportar o arquivo O problema começou depois das 14h.",technical
+"Boa noite, o aplicativo fecha sozinho ao abrir o relatório Já reiniciei tudo e continua igual.",technical
+"Oi, tudo bem? vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Por favor, o modem reinicia sozinho e o wi-fi some Isso está parando a nossa operação.",technical
+"Bom dia, o atendente foi grosseiro comigo Isso é inaceitável.",complaint
+"Oi, tudo bem? prometeram retorno em 24 horas e ninguém ligou",complaint
+Quero adicionar um novo usuário para minha equipe,account
+Quero cancelar o meu contrato Por favor confirmem por e-mail.,cancellation
+"Olá, o modem reinicia sozinho e o wi-fi some",technical
+"Oi, tudo bem? o webhook parou de enviar as notificações Isso está parando a nossa operação.",technical
+"Oi, tudo bem? o roteador fica com a luz vermelha piscando Testei em outro computador e acontece o mesmo.",technical
+Minha sessão expira a cada poucos minutos,account
+"Boa tarde, já abri três chamados e ninguém resolveu Espero uma solução definitiva.",complaint
+"Bom dia, o aplicativo fecha sozinho ao abrir o relatório Isso está parando a nossa operação.",technical
+"Por favor, preciso de uma proposta comercial para cinquenta usuários Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, quero cadastrar outra pessoa da equipe para usar a conta Já tentei pelo aplicativo também.",account
+"Oi, tudo bem? quero parar de ser cobrado e sair do plano Por favor confirmem por e-mail.",cancellation
+"Olá, não consigo fazer login na minha conta Meu usuário é o mesmo de sempre.",account
+"Oi, tudo bem? preciso de um orçamento com treinamento da equipe",sales
+"Pessoal, o sistema mostra erro 500 quando salvo um pedido",technical
+"Olá, quero falar com o gerente sobre o descaso",complaint
+"Por favor, aparece tela branca quando tento exportar o arquivo Isso está parando a nossa operação.",technical
+"Prezados, o roteador fica com a luz vermelha piscando",technical
+"Oi, tudo bem? tenho interesse em ser revendedor Somos uma empresa de 20 funcionários.",sales
+"Olá, paguei o boleto e o sistema ainda mostra a conta em aberto O comprovante está em anexo.",billing
+A fatura deste mês veio com valor maior que o contratado Podem verificar o meu histórico de pagamentos?,billing
+"Boa tarde, o técnico não apareceu na visita agendada Isso é inaceitável.",complaint
+"Boa tarde, quero mudar o nome do responsável pelo cadastro Preciso acessar ainda hoje.",account
+"Prezados, o sistema mostra erro 500 quando salvo um pedido Isso está parando a nossa operação.",technical
+"Boa noite, quais são as diferenças entre os planos",sales
+"Bom dia, o pagamento no cartão ficou como pendente",billing
+Preciso de ajuda. depois da atualização o painel não carrega os gráficos Testei em outro computador e acontece o mesmo.,technical
+"Por favor, decidimos parar de usar o serviço e encerrar o contrato Por favor confirmem por e-mail.",cancellation
+"Prezados, gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? quero falar com o gerente sobre o descaso Isso é inaceitável.",complaint
+"Oi, tudo bem? apareceu uma taxa que eu não reconheço na minha fatura O comprovante está em anexo.",billing
+"Pessoal, vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? quero testar o produto antes de assinar Somos uma empresa de 20 funcionários.",sales
+"Pessoal, desligaram a ligação no meio do atendimento Espero uma solução definitiva.",complaint
+"Por favor, o roteador fica com a luz vermelha piscando Já reiniciei tudo e continua igual.",technical
+"Por favor, preciso de um orçamento com treinamento da equipe",sales
+"Boa noite, paguei o boleto e o sistema ainda mostra a conta em aberto Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. aparece tela branca quando tento exportar o arquivo,technical
+"Pessoal, desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+Preciso de ajuda. a velocidade da internet está bem abaixo do contratado Testei em outro computador e acontece o mesmo.,technical
+Preciso de ajuda. quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.,account
+"Boa tarde, depois da atualização o painel não carrega os gráficos Já reiniciei tudo e continua igual.",technical
+"Pessoal, quero parar de ser cobrado e sair do plano Quero saber se existe multa.",cancellation
+"Por favor, pedi reembolso e o dinheiro não voltou O comprovante está em anexo.",billing
+"Por favor, quero rescindir o contrato e saber o valor da multa",cancellation
+O sistema desconecta minha sessão o tempo todo Meu usuário é o mesmo de sempre.,account
+"Por favor, pedi reembolso e o dinheiro não voltou Segue o número do pedido para conferência.",billing
+"Prezados, quero parcelar a fatura em atraso O comprovante está em anexo.",billing
+"Boa tarde, quero parar de ser cobrado e sair do plano",cancellation
+"Pessoal, quero parcelar a fatura em atraso",billing
+"Bom dia, estou decepcionado com a empresa Quero falar com um supervisor.",complaint
+Quero cadastrar outra pessoa da equipe para usar a conta,account
+Preciso de ajuda. vamos descontinuar o uso do sistema Por favor confirmem por e-mail.,cancellation
+"Por favor, gostaria de contratar o serviço de implantação",sales
+Preciso de ajuda. vocês fazem preço especial para instituições Aguardo o contato de um consultor.,sales
+Preciso de ajuda. o atendimento de vocês é péssimo Isso é inaceitável.,complaint
+"Bom dia, estou muito insatisfeito com o atendimento Isso é inaceitável.",complaint
+"Pessoal, por favor não renovem a assinatura anual Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? a impressora fiscal não comunica com o sistema O problema começou depois das 14h.",technical
+"Pessoal, já abri três chamados e ninguém resolveu",complaint
+Preciso de ajuda. gostaria de contratar o serviço de implantação,sales
+"Boa tarde, nunca fui tão mal tratado por uma empresa Quero falar com um supervisor.",complaint
+"Oi, tudo bem? aparece tela branca quando tento exportar o arquivo Já reiniciei tudo e continua igual.",technical
+"Oi, tudo bem? a qualidade do serviço piorou muito Isso é inaceitável.",complaint
+"Boa noite, a mensalidade veio duplicada e quero o estorno",billing
+Preciso de um orçamento com treinamento da equipe Aguardo o contato de um consultor.,sales
+Preciso de ajuda. quero mudar o nome do responsável pelo cadastro Já tentei pelo aplicativo também.,account
+"Pessoal, vocês fazem preço especial para instituições Somos uma empresa de 20 funcionários.",sales
+Preciso de ajuda. quais são as diferenças entre os planos Aguardo o contato de um consultor.,sales
+"Pessoal, estou muito insatisfeito com o atendimento",complaint
+A empresa vai fechar e precisamos cancelar tudo,cancellation
+"Boa noite, fui cobrado duas vezes no cartão O comprovante está em anexo.",billing
+"Oi, tudo bem? a conexão está muito lenta desde ontem Isso está parando a nossa operação.",technical
+"Prezados, não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Olá, quero desistir da compra dentro do prazo de sete dias Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, a velocidade da internet está bem abaixo do contratado O problema começou depois das 14h.",technical
+Preciso de ajuda. queremos ampliar o contrato para outras filiais Aguardo o contato de um consultor.,sales
+"Olá, quanto custa o módulo adicional de relatórios Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, o desconto combinado não apareceu no boleto",billing
+Preciso de ajuda. quero contratar mais espaço de armazenamento Podem enviar por e-mail?,sales
+"Por favor, quero falar com o gerente sobre o descaso",complaint
+"Por favor, solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.",cancellation
+"Prezados, apareceu uma taxa que eu não reconheço na minha fatura Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? a impressora fiscal não comunica com o sistema Já reiniciei tudo e continua igual.",technical
+"Bom dia, apareceu uma taxa que eu não reconheço na minha fatura O comprovante está em anexo.",billing
+"Boa tarde, a mensalidade veio duplicada e quero o estorno Segue o número do pedido para conferência.",billing
+"Olá, a integração com a API parou de responder O problema começou depois das 14h.",technical
+"Pessoal, gostaria de contratar mais licenças Podem enviar por e-mail?",sales
+"Boa tarde, fui cobrado duas vezes no cartão Podem verificar o meu histórico de pagamentos?",billing
+"Olá, vou reclamar no Reclame Aqui",complaint
+"Olá, aparece que meu usuário não tem permissão para acessar o módulo Preciso acessar ainda hoje.",account
+"Pessoal, como faço para cancelar o plano sem multa",cancellation
+"Bom dia, nenhuma máquina do escritório abre o sistema Já reiniciei tudo e continua igual.",technical
+"Boa tarde, quero adicionar um novo usuário para minha equipe",account
+Preciso mudar a data de vencimento da fatura,billing
+"Pessoal, tenho interesse em ser revendedor Somos uma empresa de 20 funcionários.",sales
+"Bom dia, desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+"Bom dia, quero cadastrar outra pessoa da equipe para usar a conta Meu usuário é o mesmo de sempre.",account
+"Olá, decidimos parar de usar o serviço e encerrar o contrato",cancellation
+"Prezados, preciso de um orçamento com treinamento da equipe",sales
+"Oi, tudo bem? a fatura deste mês veio com valor maior que o contratado",billing
+"Por favor, queremos ampliar o contrato para outras filiais",sales
+"Olá, gostaria de contratar o serviço de implantação Somos uma empresa de 20 funcionários.",sales
+Preciso de ajuda. vou mudar de cidade e preciso encerrar o contrato Quero saber se existe multa.,cancellation
+"Olá, já expliquei o mesmo problema para vários atendentes Espero uma solução definitiva.",complaint
+"Olá, o relatório não gera e mostra mensagem de falha Já reiniciei tudo e continua igual.",technical
+"Prezados, minha conta foi bloqueada depois de várias tentativas Preciso acessar ainda hoje.",account
+Preciso de ajuda. já abri três chamados e ninguém resolveu Isso é inaceitável.,complaint
+Vou mudar de cidade e preciso encerrar o contrato Quero saber se existe multa.,cancellation
+"Boa tarde, digito a senha correta e o sistema diz que está errada Meu usuário é o mesmo de sempre.",account
+"Pessoal, o pagamento no cartão ficou como pendente Segue o número do pedido para conferência.",billing
+Preciso de ajuda. quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?,billing
+Preciso de ajuda. fui ignorado depois de abrir o chamado Quero falar com um supervisor.,complaint
+"Olá, aparece tela branca quando tento exportar o arquivo Testei em outro computador e acontece o mesmo.",technical
+"Boa noite, por favor não renovem a assinatura anual",cancellation
+"Boa noite, o sistema mostra erro 500 quando salvo um pedido O problema começou depois das 14h.",technical
+"Bom dia, a impressora fiscal não comunica com o sistema O problema começou depois das 14h.",technical
+"Boa tarde, vocês fazem preço especial para instituições Podem enviar por e-mail?",sales
+"Olá, recebi aviso de acesso suspeito na minha conta Preciso acessar ainda hoje.",account
+"Prezados, aparece que meu usuário não tem permissão para acessar o módulo",account
+Mudei para fora da área atendida e quero encerrar Aguardo o protocolo do cancelamento.,cancellation
+"Prezados, vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, esqueci a senha e o e-mail de recuperação não chega Preciso acessar ainda hoje.",account
+"Oi, tudo bem? o webhook parou de enviar as notificações Testei em outro computador e acontece o mesmo.",technical
+"Bom dia, não consigo enviar arquivos, dá erro de timeout O problema começou depois das 14h.",technical
+Vou registrar reclamação no Procon se não resolverem Quero falar com um supervisor.,complaint
+Preciso de ajuda. decidimos parar de usar o serviço e encerrar o contrato Por favor confirmem por e-mail.,cancellation
+"Por favor, quero adicionar um novo usuário para minha equipe",account
+"Pessoal, o e-mail corporativo não está sincronizando",technical
+Preciso de ajuda. quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.,sales
+"Olá, não entendi os valores cobrados neste mês Preciso disso resolvido antes do vencimento.",billing
+"Por favor, preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+"Prezados, o webhook parou de enviar as notificações Isso está parando a nossa operação.",technical
+"Oi, tudo bem? quero alterar o titular da conta",account
+Preciso de ajuda. gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.,cancellation
+"Olá, não consigo fazer login na minha conta Preciso acessar ainda hoje.",account
+"Por favor, tenho interesse em ser revendedor Podem enviar por e-mail?",sales
+"Boa noite, quero testar o produto antes de assinar Podem enviar por e-mail?",sales
+Preciso de ajuda. preciso mudar a data de vencimento da fatura Segue o número do pedido para conferência.,billing
+"Boa noite, não consigo fazer login na minha conta",account
+"Por favor, quero saber o preço do plano empresarial",sales
+"Olá, minha conta foi bloqueada depois de várias tentativas Meu usuário é o mesmo de sempre.",account
+"Pessoal, minha sessão expira a cada poucos minutos Preciso acessar ainda hoje.",account
+"Bom dia, quero fazer upgrade do meu plano",sales
+"Prezados, quero a segunda via do boleto",billing
+"Pessoal, quero falar com o gerente sobre o descaso Isso é inaceitável.",complaint
+Preciso dar acesso de administrador a um colega,account
+"Bom dia, vocês atendem a minha região",sales
+"Prezados, o código de verificação em duas etapas não chega no celular Já tentei pelo aplicativo também.",account
+Preciso de ajuda. não entendi os valores cobrados neste mês Segue o número do pedido para conferência.,billing
+"Oi, tudo bem? minha sessão expira a cada poucos minutos Meu usuário é o mesmo de sempre.",account
+Preciso de ajuda. nunca fui tão mal tratado por uma empresa Isso é inaceitável.,complaint
+"Pessoal, o roteador fica com a luz vermelha piscando Já reiniciei tudo e continua igual.",technical
+Preciso de ajuda. quero saber o preço do plano empresarial Aguardo o contato de um consultor.,sales
+"Bom dia, existe período de teste gratuito Aguardo o contato de um consultor.",sales
+"Boa noite, como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+Preciso de ajuda. quero cadastrar outra pessoa da equipe para usar a conta,account
+"Bom dia, preciso dar acesso de administrador a um colega Preciso acessar ainda hoje.",account
+"Prezados, minha conta foi bloqueada depois de várias tentativas Já tentei pelo aplicativo também.",account
+"Boa noite, quero contratar mais espaço de armazenamento Aguardo o contato de um consultor.",sales
+Não entendi os valores cobrados neste mês Segue o número do pedido para conferência.,billing
+"Prezados, o código de verificação em duas etapas não chega no celular",account
+"Pessoal, vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+O relatório não gera e mostra mensagem de falha Testei em outro computador e acontece o mesmo.,technical
+Preciso de ajuda. estou muito insatisfeito com o atendimento Quero falar com um supervisor.,complaint
+"Por favor, o débito automático não foi feito e agora tem juros Podem verificar o meu histórico de pagamentos?",billing
+"Boa noite, o sistema mostra erro 500 quando salvo um pedido Isso está parando a nossa operação.",technical
+"Por favor, quero alterar o titular da conta Preciso acessar ainda hoje.",account
+"Oi, tudo bem? o certificado do site dá erro no navegador Já reiniciei tudo e continua igual.",technical
+"Bom dia, digito a senha correta e o sistema diz que está errada Meu usuário é o mesmo de sempre.",account
+"Boa tarde, estou decepcionado com a empresa",complaint
+"Por favor, não quero mais o serviço, por favor cancelem Quero saber se existe multa.",cancellation
+"Prezados, o desconto combinado não apareceu no boleto O comprovante está em anexo.",billing
+"Bom dia, tenho interesse em ser revendedor Podem enviar por e-mail?",sales
+"Boa noite, gostaria de contratar o serviço de implantação Podem enviar por e-mail?",sales
+Preciso de ajuda. minha conta foi bloqueada depois de várias tentativas Já tentei pelo aplicativo também.,account
+Tenho interesse em ser revendedor,sales
+"Pessoal, desligaram a ligação no meio do atendimento",complaint
+"Boa noite, é um absurdo esperar uma semana por uma resposta Isso é inaceitável.",complaint
+"Olá, aparece tela branca quando tento exportar o arquivo O problema começou depois das 14h.",technical
+Não consigo fazer login na minha conta,account
+"Pessoal, aparece tela branca quando tento exportar o arquivo Já reiniciei tudo e continua igual.",technical
+"Boa noite, mudei para fora da área atendida e quero encerrar",cancellation
+"Pessoal, quero a segunda via do boleto O comprovante está em anexo.",billing
+"Oi, tudo bem? mudei para fora da área atendida e quero encerrar Quero saber se existe multa.",cancellation
+"Oi, tudo bem? aparece tela branca quando tento exportar o arquivo",technical
+"Pessoal, o sistema mostra erro 500 quando salvo um pedido Testei em outro computador e acontece o mesmo.",technical
+"Bom dia, o link de redefinição de senha expirou",account
+"Por favor, gostaria de contratar mais licenças Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? vamos descontinuar o uso do sistema Por favor confirmem por e-mail.",cancellation
+"Olá, quero rescindir o contrato e saber o valor da multa",cancellation
+"Boa tarde, quero cancelar o meu contrato",cancellation
+"Bom dia, fui ignorado depois de abrir o chamado Isso é inaceitável.",complaint
+"Prezados, mudei para fora da área atendida e quero encerrar Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. vocês atendem a minha região Somos uma empresa de 20 funcionários.,sales
+"Bom dia, desejo encerrar definitivamente a minha conta Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, nenhuma máquina do escritório abre o sistema O problema começou depois das 14h.",technical
+Preciso de ajuda. paguei o boleto e o sistema ainda mostra a conta em aberto Podem verificar o meu histórico de pagamentos?,billing
+"Boa tarde, vou reclamar no Reclame Aqui Espero uma solução definitiva.",complaint
+"Bom dia, gostaria de encerrar a assinatura no fim do mês Quero saber se existe multa.",cancellation
+Preciso de ajuda. vou registrar reclamação no Procon se não resolverem Quero falar com um supervisor.,complaint
+"Olá, existe período de teste gratuito Podem enviar por e-mail?",sales
+"Bom dia, preciso mudar a data de vencimento da fatura",billing
+"Prezados, a fatura deste mês veio com valor maior que o contratado",billing
+"Pessoal, fui mal atendido na loja",complaint
+Preciso de ajuda. nunca fui tão mal tratado por uma empresa,complaint
+"Boa noite, a fatura deste mês veio com valor maior que o contratado Segue o número do pedido para conferência.",billing
+Preciso de ajuda. preciso remover o acesso de um funcionário que saiu Já tentei pelo aplicativo também.,account
+"Olá, quais são as diferenças entre os planos",sales
+"Pessoal, solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, vou registrar reclamação no Procon se não resolverem Espero uma solução definitiva.",complaint
+"Pessoal, quero cancelar o meu contrato Por favor confirmem por e-mail.",cancellation
+"Prezados, a velocidade da internet está bem abaixo do contratado Já reiniciei tudo e continua igual.",technical
+"Boa tarde, gostaria de contratar o serviço de implantação",sales
+"Olá, quero cancelar o meu contrato",cancellation
+Depois da atualização o painel não carrega os gráficos Testei em outro computador e acontece o mesmo.,technical
+"Oi, tudo bem? a conexão está muito lenta desde ontem Já reiniciei tudo e continua igual.",technical
+"Prezados, fui ignorado depois de abrir o chamado Espero uma solução definitiva.",complaint
+"Olá, mudei para fora da área atendida e quero encerrar",cancellation
+"Oi, tudo bem? vocês atendem a minha região Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.",account
+"Boa tarde, vamos descontinuar o uso do sistema Aguardo o protocolo do cancelamento.",cancellation
+"Prezados, decidimos parar de usar o serviço e encerrar o contrato Quero saber se existe multa.",cancellation
+"Preciso de ajuda. não consigo enviar arquivos, dá erro de timeout Isso está parando a nossa operação.",technical
+"Bom dia, vou reclamar no Reclame Aqui Quero falar com um supervisor.",complaint
+"Pessoal, aparece que meu usuário não tem permissão para acessar o módulo Meu usuário é o mesmo de sempre.",account
+"Boa noite, quero parcelar a fatura em atraso Preciso disso resolvido antes do vencimento.",billing
+"Olá, preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+"Boa tarde, preciso mudar a data de vencimento da fatura Preciso disso resolvido antes do vencimento.",billing
+"Boa tarde, o pix que fiz não foi reconhecido no pagamento Podem verificar o meu histórico de pagamentos?",billing
+"Olá, minha conta foi bloqueada depois de várias tentativas Já tentei pelo aplicativo também.",account
+"Oi, tudo bem? não entendi os valores cobrados neste mês O comprovante está em anexo.",billing
+"Boa tarde, vou registrar reclamação no Procon se não resolverem Quero falar com um supervisor.",complaint
+Preciso de ajuda. o aplicativo fecha sozinho ao abrir o relatório Testei em outro computador e acontece o mesmo.,technical
+"Pessoal, quero rescindir o contrato e saber o valor da multa Aguardo o protocolo do cancelamento.",cancellation
+"Bom dia, tenho interesse em ser revendedor Somos uma empresa de 20 funcionários.",sales
+"Olá, não entendi os valores cobrados neste mês Podem verificar o meu histórico de pagamentos?",billing
+Preciso de ajuda. a fatura deste mês veio com valor maior que o contratado Podem verificar o meu histórico de pagamentos?,billing
+"Boa noite, quero adicionar um novo usuário para minha equipe Preciso acessar ainda hoje.",account
+"Boa tarde, quero desistir da compra dentro do prazo de sete dias Quero saber se existe multa.",cancellation
+"Pessoal, prometeram retorno em 24 horas e ninguém ligou",complaint
+"Boa noite, vou registrar reclamação no Procon se não resolverem Quero falar com um supervisor.",complaint
+"Por favor, o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+O aplicativo fecha sozinho ao abrir o relatório O problema começou depois das 14h.,technical
+"Olá, o aplicativo fecha sozinho ao abrir o relatório Já reiniciei tudo e continua igual.",technical
+"Prezados, desejo encerrar definitivamente a minha conta Quero saber se existe multa.",cancellation
+"Olá, solicito o cancelamento e a devolução proporcional",cancellation
+"Pessoal, já abri três chamados e ninguém resolveu Espero uma solução definitiva.",complaint
+"Prezados, tenho interesse em ser revendedor Somos uma empresa de 20 funcionários.",sales
+"Olá, quero parar de ser cobrado e sair do plano Quero saber se existe multa.",cancellation
+"Bom dia, existe período de teste gratuito Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? a conexão está muito lenta desde ontem Testei em outro computador e acontece o mesmo.",technical
+"Olá, a fatura deste mês veio com valor maior que o contratado Podem verificar o meu histórico de pagamentos?",billing
+Preciso de ajuda. o certificado do site dá erro no navegador Isso está parando a nossa operação.,technical
+"Olá, aparece tela branca quando tento exportar o arquivo Já reiniciei tudo e continua igual.",technical
+"Boa noite, o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+"Bom dia, fui cobrado duas vezes no cartão Podem verificar o meu histórico de pagamentos?",billing
+"Por favor, quero parar de ser cobrado e sair do plano",cancellation
+"Boa noite, quero falar com o gerente sobre o descaso Isso é inaceitável.",complaint
+"Pessoal, é um absurdo esperar uma semana por uma resposta Quero falar com um supervisor.",complaint
+"Pessoal, cobraram multa por atraso mas paguei em dia Podem verificar o meu histórico de pagamentos?",billing
+Quero a segunda via do boleto,billing
+Por favor não renovem a assinatura anual Aguardo o protocolo do cancelamento.,cancellation
+"Boa noite, a qualidade do serviço piorou muito Espero uma solução definitiva.",complaint
+Preciso de ajuda. o webhook parou de enviar as notificações Testei em outro computador e acontece o mesmo.,technical
+Quero parar de ser cobrado e sair do plano Quero saber se existe multa.,cancellation
+"Oi, tudo bem? existe período de teste gratuito Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, não consigo fazer login na minha conta Já tentei pelo aplicativo também.",account
+"Prezados, por favor não renovem a assinatura anual Quero saber se existe multa.",cancellation
+"Olá, vocês atendem a minha região Aguardo o contato de um consultor.",sales
+"Boa tarde, decidimos parar de usar o serviço e encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, o pagamento no cartão ficou como pendente Preciso disso resolvido antes do vencimento.",billing
+"Olá, o roteador fica com a luz vermelha piscando Já reiniciei tudo e continua igual.",technical
+"Boa noite, a conexão está muito lenta desde ontem",technical
+"Boa tarde, quanto custa o módulo adicional de relatórios Podem enviar por e-mail?",sales
+"Por favor, esqueci a senha e o e-mail de recuperação não chega Preciso acessar ainda hoje.",account
+"Olá, gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.",cancellation
+"Bom dia, quero cancelar o meu contrato",cancellation
+Fui ignorado depois de abrir o chamado,complaint
+"Olá, esqueci a senha e o e-mail de recuperação não chega",account
+"Prezados, tenho interesse em ser revendedor Aguardo o contato de um consultor.",sales
+"Boa tarde, desligaram a ligação no meio do atendimento Isso é inaceitável.",complaint
+"Oi, tudo bem? desejo encerrar definitivamente a minha conta Aguardo o protocolo do cancelamento.",cancellation
+"Prezados, a impressora fiscal não comunica com o sistema Testei em outro computador e acontece o mesmo.",technical
+"Boa tarde, quero saber o preço do plano empresarial Aguardo o contato de um consultor.",sales
+"Prezados, o sistema mostra erro 500 quando salvo um pedido Testei em outro computador e acontece o mesmo.",technical
+Preciso de ajuda. o site está fora do ar para todos aqui da empresa,technical
+"Oi, tudo bem? estou decepcionado com a empresa",complaint
+"Oi, tudo bem? mudei para fora da área atendida e quero encerrar",cancellation
+"Oi, tudo bem? queremos ampliar o contrato para outras filiais",sales
+"Pessoal, gostaria de contratar o serviço de implantação Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? digito a senha correta e o sistema diz que está errada Preciso acessar ainda hoje.",account
+"Pessoal, queremos ampliar o contrato para outras filiais Somos uma empresa de 20 funcionários.",sales
+"Prezados, quero alterar o titular da conta",account
+Preciso de ajuda. quero receber a cobrança por e-mail Segue o número do pedido para conferência.,billing
+"Por favor, quero cancelar o meu contrato Por favor confirmem por e-mail.",cancellation
+"Prezados, apareceu uma taxa que eu não reconheço na minha fatura",billing
+"Olá, quero fazer upgrade do meu plano Podem enviar por e-mail?",sales
+"Bom dia, a impressão de etiquetas parou depois da atualização Testei em outro computador e acontece o mesmo.",technical
+"Pessoal, preciso remover o acesso de um funcionário que saiu Meu usuário é o mesmo de sempre.",account
+"Boa noite, preciso remover o acesso de um funcionário que saiu Já tentei pelo aplicativo também.",account
+"Por favor, estou pagando por um serviço que não recebo Quero falar com um supervisor.",complaint
+"Prezados, já expliquei o mesmo problema para vários atendentes Quero falar com um supervisor.",complaint
+Preciso de ajuda. vamos descontinuar o uso do sistema,cancellation
+"Oi, tudo bem? preciso remover o acesso de um funcionário que saiu Já tentei pelo aplicativo também.",account
+"Bom dia, o atendimento de vocês é péssimo Espero uma solução definitiva.",complaint
+"Bom dia, solicito o cancelamento e a devolução proporcional Por favor confirmem por e-mail.",cancellation
+O pagamento no cartão ficou como pendente Preciso disso resolvido antes do vencimento.,billing
+"Boa tarde, preciso mudar a data de vencimento da fatura Segue o número do pedido para conferência.",billing
+"Bom dia, como faço para cancelar o plano sem multa Quero saber se existe multa.",cancellation
+"Boa tarde, quero rescindir o contrato e saber o valor da multa Quero saber se existe multa.",cancellation
+"Bom dia, quero mudar o nome do responsável pelo cadastro Já tentei pelo aplicativo também.",account
+"Por favor, a qualidade do serviço piorou muito Espero uma solução definitiva.",complaint
+"Oi, tudo bem? o site está fora do ar para todos aqui da empresa",technical
+"Oi, tudo bem? gostaria de contratar o serviço de implantação Podem enviar por e-mail?",sales
+"Boa tarde, preciso dar acesso de administrador a um colega",account
+"Boa noite, quero cadastrar outra pessoa da equipe para usar a conta Meu usuário é o mesmo de sempre.",account
+"Oi, tudo bem? não consigo enviar arquivos, dá erro de timeout Isso está parando a nossa operação.",technical
+"Boa noite, o aplicativo trava no celular durante o carregamento Testei em outro computador e acontece o mesmo.",technical
+"Bom dia, a sincronização do estoque está travada O problema começou depois das 14h.",technical
+"Boa tarde, vou mudar de cidade e preciso encerrar o contrato",cancellation
+"Prezados, estou pagando por um serviço que não recebo Espero uma solução definitiva.",complaint
+"Prezados, quero contratar mais espaço de armazenamento Aguardo o contato de um consultor.",sales
+"Boa tarde, vou mudar de cidade e preciso encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Oi, tudo bem? apareceu uma taxa que eu não reconheço na minha fatura",billing
+"Bom dia, gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, é um absurdo esperar uma semana por uma resposta",complaint
+"Olá, nunca fui tão mal tratado por uma empresa",complaint
+"Prezados, quero agendar uma demonstração do sistema",sales
+"Prezados, decidimos parar de usar o serviço e encerrar o contrato Aguardo o protocolo do cancelamento.",cancellation
+"Olá, o valor do reajuste não foi informado",billing
+"Pessoal, vocês atendem a minha região Podem enviar por e-mail?",sales
+"Prezados, a sincronização do estoque está travada Testei em outro computador e acontece o mesmo.",technical
+"Olá, preciso remover o acesso de um funcionário que saiu",account
+"Por favor, quero agendar uma demonstração do sistema Somos uma empresa de 20 funcionários.",sales
+"Bom dia, o link de redefinição de senha expirou Meu usuário é o mesmo de sempre.",account
+"Oi, tudo bem? a qualidade do serviço piorou muito Espero uma solução definitiva.",complaint
+Fui mal atendido na loja Espero uma solução definitiva.,complaint
+Preciso de ajuda. gostaria de encerrar a assinatura no fim do mês,cancellation
+"Por favor, mudei para fora da área atendida e quero encerrar",cancellation
+"Bom dia, não recebi a nota fiscal do último pagamento Preciso disso resolvido antes do vencimento.",billing
+"Boa noite, a cobrança continua vindo depois do pagamento",billing
+"Olá, por favor não renovem a assinatura anual",cancellation
+"Oi, tudo bem? quero parcelar a fatura em atraso",billing
+"Prezados, quero agendar uma demonstração do sistema Podem enviar por e-mail?",sales
+"Prezados, é um absurdo esperar uma semana por uma resposta Espero uma solução definitiva.",complaint
+"Prezados, já expliquei o mesmo problema para vários atendentes Isso é inaceitável.",complaint
+O aplicativo trava no celular durante o carregamento Já reiniciei tudo e continua igual.,technical
+"Oi, tudo bem? paguei o boleto e o sistema ainda mostra a conta em aberto Segue o número do pedido para conferência.",billing
+"Prezados, vocês atendem a minha região Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, não consigo fazer login na minha conta Meu usuário é o mesmo de sempre.",account
+"Boa tarde, minha sessão expira a cada poucos minutos Já tentei pelo aplicativo também.",account
+"Olá, a mensalidade veio duplicada e quero o estorno",billing
+Preciso de ajuda. a internet está caindo várias vezes por dia,technical
+"Por favor, o atendimento de vocês é péssimo Quero falar com um supervisor.",complaint
+"Olá, gostaria de contratar o serviço de implantação Aguardo o contato de um consultor.",sales
+"Pessoal, o código de verificação em duas etapas não chega no celular Preciso acessar ainda hoje.",account
+"Boa noite, depois da atualização o painel não carrega os gráficos",technical
+"Boa noite, perdi o celular com o autenticador de dois fatores Preciso acessar ainda hoje.",account
+Minha conta foi bloqueada depois de várias tentativas Preciso acessar ainda hoje.,account
+"Por favor, vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.",sales
+"Boa noite, quero cadastrar outra pessoa da equipe para usar a conta",account
+Preciso de ajuda. tenho interesse em ser revendedor Somos uma empresa de 20 funcionários.,sales
+"Por favor, o aplicativo trava no celular durante o carregamento Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? quero receber a cobrança por e-mail Preciso disso resolvido antes do vencimento.",billing
+"Oi, tudo bem? existe período de teste gratuito",sales
+"Olá, quero fazer upgrade do meu plano Somos uma empresa de 20 funcionários.",sales
+Preciso de ajuda. não recebi a nota fiscal do último pagamento Podem verificar o meu histórico de pagamentos?,billing
+"Prezados, o pagamento no cartão ficou como pendente Segue o número do pedido para conferência.",billing
+"Oi, tudo bem? minha conta foi bloqueada depois de várias tentativas Já tentei pelo aplicativo também.",account
+Preciso de ajuda. a impressora fiscal não comunica com o sistema Já reiniciei tudo e continua igual.,technical
+"Por favor, quero contratar mais espaço de armazenamento Podem enviar por e-mail?",sales
+"Olá, perdi o celular com o autenticador de dois fatores Preciso acessar ainda hoje.",account
+"Prezados, prometeram retorno em 24 horas e ninguém ligou Espero uma solução definitiva.",complaint
+"Prezados, solicito o cancelamento e a devolução proporcional Quero saber se existe multa.",cancellation
+"Pessoal, esqueci a senha e o e-mail de recuperação não chega Preciso acessar ainda hoje.",account
+"Boa tarde, preciso de um orçamento com treinamento da equipe Podem enviar por e-mail?",sales
+Preciso de ajuda. o link de redefinição de senha expirou Preciso acessar ainda hoje.,account
+"Boa noite, quero mudar o nome do responsável pelo cadastro Preciso acessar ainda hoje.",account
+"Pessoal, não consigo enviar arquivos, dá erro de timeout Testei em outro computador e acontece o mesmo.",technical
+"Olá, a sincronização do estoque está travada",technical
+"Oi, tudo bem? aparece que meu usuário não tem permissão para acessar o módulo",account
+"Pessoal, estou decepcionado com a empresa",complaint
+Quero contratar mais espaço de armazenamento Podem enviar por e-mail?,sales
+"Pessoal, desligaram a ligação no meio do atendimento Isso é inaceitável.",complaint
+"Boa noite, cobraram multa por atraso mas paguei em dia",billing
+"Boa tarde, quero mudar o nome do responsável pelo cadastro Já tentei pelo aplicativo também.",account
+"Bom dia, preciso de um orçamento com treinamento da equipe Podem enviar por e-mail?",sales
+Preciso de ajuda. quero receber a cobrança por e-mail O comprovante está em anexo.,billing
+"Pessoal, paguei o boleto e o sistema ainda mostra a conta em aberto Preciso disso resolvido antes do vencimento.",billing
+"Oi, tudo bem? vou mudar de cidade e preciso encerrar o contrato",cancellation
+"Por favor, é um absurdo esperar uma semana por uma resposta Quero falar com um supervisor.",complaint
+"Olá, preciso da nota fiscal com os dados da empresa O comprovante está em anexo.",billing
+Preciso de uma proposta comercial para cinquenta usuários Podem enviar por e-mail?,sales
+"Por favor, não entendi os valores cobrados neste mês Segue o número do pedido para conferência.",billing
+"Por favor, quero mudar o nome do responsável pelo cadastro Preciso acessar ainda hoje.",account
+Preciso de ajuda. o desconto combinado não apareceu no boleto Podem verificar o meu histórico de pagamentos?,billing
+"Pessoal, preciso da nota fiscal com os dados da empresa",billing
+"Prezados, vocês têm desconto para pagamento anual Aguardo o contato de um consultor.",sales
+"Olá, quero cancelar o meu contrato Quero saber se existe multa.",cancellation
+"Oi, tudo bem? gostaria de encerrar a assinatura no fim do mês",cancellation
+Quero a segunda via do boleto Segue o número do pedido para conferência.,billing
+"Bom dia, a integração com a API parou de responder",technical
+"Pessoal, a sincronização do estoque está travada",technical
+"Olá, gostaria de contratar o serviço de implantação",sales
+"Boa noite, quero a segunda via do boleto",billing
+"Pessoal, o modem reinicia sozinho e o wi-fi some Testei em outro computador e acontece o mesmo.",technical
+Preciso trocar o e-mail cadastrado,account
+"Pessoal, quero cadastrar outra pessoa da equipe para usar a conta Já tentei pelo aplicativo também.",account
+"Oi, tudo bem? o atendente foi grosseiro comigo",complaint
+Preciso de ajuda. estou pagando por um serviço que não recebo Isso é inaceitável.,complaint
+"Bom dia, minha sessão expira a cada poucos minutos Preciso acessar ainda hoje.",account
+"Boa noite, o webhook parou de enviar as notificações",technical
+"Oi, tudo bem? a velocidade da internet está bem abaixo do contratado Isso está parando a nossa operação.",technical
+"Bom dia, vou mudar de cidade e preciso encerrar o contrato",cancellation
+Preciso de ajuda. quero cancelar o meu contrato Quero saber se existe multa.,cancellation
+"Oi, tudo bem? estou decepcionado com a empresa Quero falar com um supervisor.",complaint
+"Olá, gostaria de encerrar a assinatura no fim do mês",cancellation
+"Oi, tudo bem? vamos descontinuar o uso do sistema Aguardo o protocolo do cancelamento.",cancellation
+"Por favor, a fatura deste mês veio com valor maior que o contratado Segue o número do pedido para conferência.",billing
+"Boa noite, é um absurdo esperar uma semana por uma resposta Quero falar com um supervisor.",complaint
+"Boa tarde, o débito automático não foi feito e agora tem juros Preciso disso resolvido antes do vencimento.",billing
+"Por favor, digito a senha correta e o sistema diz que está errada",account
+"Oi, tudo bem? apareceu uma taxa que eu não reconheço na minha fatura Podem verificar o meu histórico de pagamentos?",billing
+Preciso de ajuda. a sincronização do estoque está travada,technical
+"Boa tarde, gostaria de contratar o serviço de implantação Aguardo o contato de um consultor.",sales
+"Prezados, tenho interesse em ser revendedor Podem enviar por e-mail?",sales
+"Por favor, o aplicativo trava no celular durante o carregamento O problema começou depois das 14h.",technical
+"Prezados, aparece que meu usuário não tem permissão para acessar o módulo Já tentei pelo aplicativo também.",account
+"Olá, o técnico não apareceu na visita agendada Espero uma solução definitiva.",complaint
+"Boa noite, preciso trocar o e-mail cadastrado Preciso acessar ainda hoje.",account
+"Prezados, a sincronização do estoque está travada Isso está parando a nossa operação.",technical
+"Por favor, vamos descontinuar o uso do sistema",cancellation
+"Prezados, não recebi a nota fiscal do último pagamento Preciso disso resolvido antes do vencimento.",billing
+"Boa tarde, o atendimento de vocês é péssimo",complaint
+"Por favor, aparece que meu usuário não tem permissão para acessar o módulo",account
+"Boa tarde, a fatura deste mês veio com valor maior que o contratado Segue o número do pedido para conferência.",billing
+"Boa tarde, o link de redefinição de senha expirou Já tentei pelo aplicativo também.",account
+Quero adicionar um novo usuário para minha equipe Preciso acessar ainda hoje.,account
+"Pessoal, a mensalidade veio duplicada e quero o estorno O comprovante está em anexo.",billing
+Quero falar com o gerente sobre o descaso Isso é inaceitável.,complaint
+"Pessoal, depois da atualização o painel não carrega os gráficos Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? quero cancelar o meu contrato",cancellation
+"Oi, tudo bem? quero saber o preço do plano empresarial",sales
+"Prezados, quero agendar uma demonstração do sistema Somos uma empresa de 20 funcionários.",sales
+"Prezados, a integração com a API parou de responder Isso está parando a nossa operação.",technical
+"Boa noite, vocês atendem a minha região Podem enviar por e-mail?",sales
+"Olá, quero contratar mais espaço de armazenamento Podem enviar por e-mail?",sales
+"Por favor, meu acesso foi suspenso sem aviso Preciso acessar ainda hoje.",account
+"Boa noite, perdi o celular com o autenticador de dois fatores",account
+"Pessoal, preciso mudar a data de vencimento da fatura",billing
+"Bom dia, recebi aviso de acesso suspeito na minha conta Meu usuário é o mesmo de sempre.",account
+"Prezados, o relatório não gera e mostra mensagem de falha Já reiniciei tudo e continua igual.",technical
+"Boa noite, preciso mudar a data de vencimento da fatura Preciso disso resolvido antes do vencimento.",billing
+"Boa noite, estou decepcionado com a empresa Isso é inaceitável.",complaint
+"Bom dia, digito a senha correta e o sistema diz que está errada",account
+"Olá, vocês têm desconto para pagamento anual Aguardo o contato de um consultor.",sales
+"Olá, depois da atualização o painel não carrega os gráficos",technical
+"Bom dia, preciso da nota fiscal com os dados da empresa",billing
+"Oi, tudo bem? quanto custa o módulo adicional de relatórios Podem enviar por e-mail?",sales
+"Bom dia, vocês têm desconto para pagamento anual",sales
+"Boa tarde, esqueci a senha e o e-mail de recuperação não chega Meu usuário é o mesmo de sempre.",account
+"Por favor, quero saber o preço do plano empresarial Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.",account
+"Oi, tudo bem? vocês atendem a minha região Podem enviar por e-mail?",sales
+"Bom dia, quero parcelar a fatura em atraso Podem verificar o meu histórico de pagamentos?",billing
+"Pessoal, quero falar com o gerente sobre o descaso Quero falar com um supervisor.",complaint
+"Olá, não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Olá, o atendimento de vocês é péssimo",complaint
+"Olá, preciso de um orçamento com treinamento da equipe Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, quero rescindir o contrato e saber o valor da multa Aguardo o protocolo do cancelamento.",cancellation
+"Boa noite, vocês atendem a minha região",sales
+"Bom dia, o aplicativo fecha sozinho ao abrir o relatório",technical
+"Oi, tudo bem? quero parar de ser cobrado e sair do plano Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, a internet está caindo várias vezes por dia",technical
+"Olá, preciso da nota fiscal com os dados da empresa Podem verificar o meu histórico de pagamentos?",billing
+"Bom dia, gostaria de encerrar a assinatura no fim do mês Por favor confirmem por e-mail.",cancellation
+"Prezados, solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, o sistema desconecta minha sessão o tempo todo Preciso acessar ainda hoje.",account
+"Pessoal, quero cadastrar outra pessoa da equipe para usar a conta Meu usuário é o mesmo de sempre.",account
+"Prezados, a conexão está muito lenta desde ontem O problema começou depois das 14h.",technical
+"Prezados, a impressão de etiquetas parou depois da atualização Isso está parando a nossa operação.",technical
+"Prezados, o pix que fiz não foi reconhecido no pagamento O comprovante está em anexo.",billing
+"Por favor, quanto custa o módulo adicional de relatórios Podem enviar por e-mail?",sales
+"Bom dia, quero contratar mais espaço de armazenamento",sales
+"Bom dia, como faço para cancelar o plano sem multa",cancellation
+"Boa tarde, minha conta foi bloqueada depois de várias tentativas Meu usuário é o mesmo de sempre.",account
+Perdi o celular com o autenticador de dois fatores Preciso acessar ainda hoje.,account
+"Olá, desligaram a ligação no meio do atendimento",complaint
+"Olá, a mensalidade veio duplicada e quero o estorno Segue o número do pedido para conferência.",billing
+O atendimento de vocês é péssimo Espero uma solução definitiva.,complaint
+Vocês têm desconto para pagamento anual Somos uma empresa de 20 funcionários.,sales
+"Boa noite, vamos descontinuar o uso do sistema",cancellation
+"Bom dia, preciso remover o acesso de um funcionário que saiu",account
+"Prezados, estou muito insatisfeito com o atendimento Quero falar com um supervisor.",complaint
+"Prezados, fui ignorado depois de abrir o chamado Quero falar com um supervisor.",complaint
+"Bom dia, perdi o celular com o autenticador de dois fatores",account
+"Oi, tudo bem? quero alterar o titular da conta Já tentei pelo aplicativo também.",account
+"Por favor, o site está fora do ar para todos aqui da empresa Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? prometeram retorno em 24 horas e ninguém ligou Espero uma solução definitiva.",complaint
+"Boa tarde, quero parcelar a fatura em atraso Segue o número do pedido para conferência.",billing
+"Bom dia, o modem reinicia sozinho e o wi-fi some",technical
+"Boa tarde, o atendente foi grosseiro comigo Isso é inaceitável.",complaint
+Preciso de uma proposta comercial para cinquenta usuários Aguardo o contato de um consultor.,sales
+"Boa tarde, preciso remover o acesso de um funcionário que saiu",account
+"Por favor, esqueci a senha e o e-mail de recuperação não chega",account
+"Pessoal, apareceu uma taxa que eu não reconheço na minha fatura Segue o número do pedido para conferência.",billing
+"Oi, tudo bem? desligaram a ligação no meio do atendimento",complaint
+"Olá, por favor não renovem a assinatura anual Quero saber se existe multa.",cancellation
+"Oi, tudo bem? gostaria de contratar o serviço de implantação Aguardo o contato de um consultor.",sales
+"Boa noite, não consigo enviar arquivos, dá erro de timeout",technical
+"Prezados, o valor do reajuste não foi informado",billing
+"Boa noite, quanto custa o módulo adicional de relatórios Aguardo o contato de um consultor.",sales
+"Prezados, gostaria de encerrar a assinatura no fim do mês Quero saber se existe multa.",cancellation
+A cobrança continua vindo depois do pagamento Podem verificar o meu histórico de pagamentos?,billing
+"Olá, o débito automático não foi feito e agora tem juros Preciso disso resolvido antes do vencimento.",billing
+"Por favor, preciso da nota fiscal com os dados da empresa Segue o número do pedido para conferência.",billing
+"Oi, tudo bem? o aplicativo trava no celular durante o carregamento Testei em outro computador e acontece o mesmo.",technical
+"Olá, minha sessão expira a cada poucos minutos",account
+"Prezados, o relatório não gera e mostra mensagem de falha O problema começou depois das 14h.",technical
+"Pessoal, preciso de uma proposta comercial para cinquenta usuários Somos uma empresa de 20 funcionários.",sales
+"Bom dia, estou pagando por um serviço que não recebo Espero uma solução definitiva.",complaint
+"Oi, tudo bem? solicito o cancelamento e a devolução proporcional Quero saber se existe multa.",cancellation
+"Pessoal, fui mal atendido na loja Quero falar com um supervisor.",complaint
+"Bom dia, quero agendar uma demonstração do sistema",sales
+"Olá, quero saber o preço do plano empresarial Aguardo o contato de um consultor.",sales
+"Boa noite, solicito o cancelamento e a devolução proporcional Aguardo o protocolo do cancelamento.",cancellation
+Preciso de ajuda. existe período de teste gratuito,sales
+"Oi, tudo bem? quanto custa o módulo adicional de relatórios Aguardo o contato de um consultor.",sales
+"Boa noite, o modem reinicia sozinho e o wi-fi some",technical
+"Pessoal, digito a senha correta e o sistema diz que está errada Já tentei pelo aplicativo também.",account
+Preciso de ajuda. vocês atendem a minha região Aguardo o contato de um consultor.,sales
+Quero agendar uma demonstração do sistema,sales
+Preciso de ajuda. existe período de teste gratuito Aguardo o contato de um consultor.,sales
+Preciso de ajuda. o sistema desconecta minha sessão o tempo todo Já tentei pelo aplicativo também.,account
+"Olá, quero adicionar um novo usuário para minha equipe Meu usuário é o mesmo de sempre.",account
+"Prezados, gostaria de contratar o serviço de implantação Aguardo o contato de um consultor.",sales
+"Oi, tudo bem? quero parar de ser cobrado e sair do plano Quero saber se existe multa.",cancellation
+"Olá, esqueci a senha e o e-mail de recuperação não chega Preciso acessar ainda hoje.",account
+"Boa noite, vocês fazem preço especial para instituições",sales
+Vamos descontinuar o uso do sistema,cancellation
+A qualidade do serviço piorou muito Quero falar com um supervisor.,complaint
+"Boa noite, quais são as diferenças entre os planos Aguardo o contato de um consultor.",sales
+"Bom dia, quanto custa o módulo adicional de relatórios Somos uma empresa de 20 funcionários.",sales
+Preciso de ajuda. quero testar o produto antes de assinar,sales
+"Bom dia, prometeram retorno em 24 horas e ninguém ligou Isso é inaceitável.",complaint
+"Bom dia, quero parcelar a fatura em atraso Preciso disso resolvido antes do vencimento.",billing
+"Oi, tudo bem? fui ignorado depois de abrir o chamado Espero uma solução definitiva.",complaint
+O site está fora do ar para todos aqui da empresa Testei em outro computador e acontece o mesmo.,technical
+"Por favor, o sistema mostra erro 500 quando salvo um pedido Já reiniciei tudo e continua igual.",technical
+"Bom dia, quero saber o preço do plano empresarial Aguardo o contato de um consultor.",sales
+"Boa noite, mudei para fora da área atendida e quero encerrar Quero saber se existe multa.",cancellation
+"Pessoal, quanto custa o módulo adicional de relatórios Podem enviar por e-mail?",sales
+"Pessoal, preciso remover o acesso de um funcionário que saiu Preciso acessar ainda hoje.",account
+"Oi, tudo bem? meu acesso foi suspenso sem aviso Preciso acessar ainda hoje.",account
+Preciso de ajuda. paguei o boleto e o sistema ainda mostra a conta em aberto Preciso disso resolvido antes do vencimento.,billing
+Preciso de ajuda. nenhuma máquina do escritório abre o sistema Já reiniciei tudo e continua igual.,technical
+"Boa noite, mudei para fora da área atendida e quero encerrar Aguardo o protocolo do cancelamento.",cancellation
+"Boa tarde, o código de verificação em duas etapas não chega no celular",account
+"Bom dia, quero a segunda via do boleto O comprovante está em anexo.",billing
+"Prezados, desligaram a ligação no meio do atendimento Quero falar com um supervisor.",complaint
+Gostaria de encerrar a assinatura no fim do mês,cancellation
+"Boa noite, o pix que fiz não foi reconhecido no pagamento",billing
+"Oi, tudo bem? preciso remover o acesso de um funcionário que saiu",account
+"Oi, tudo bem? o link de redefinição de senha expirou",account
+"Oi, tudo bem? aparece que meu usuário não tem permissão para acessar o módulo Preciso acessar ainda hoje.",account
+"Bom dia, preciso trocar o e-mail cadastrado",account
+"Prezados, não recebi a nota fiscal do último pagamento O comprovante está em anexo.",billing
+"Prezados, preciso da nota fiscal com os dados da empresa O comprovante está em anexo.",billing
+Preciso de ajuda. preciso dar acesso de administrador a um colega Preciso acessar ainda hoje.,account
+"Boa tarde, quero testar o produto antes de assinar Aguardo o contato de um consultor.",sales
+"Bom dia, quero parar de ser cobrado e sair do plano Quero saber se existe multa.",cancellation
+"Boa tarde, a sincronização do estoque está travada Já reiniciei tudo e continua igual.",technical
+"Olá, tenho interesse em ser revendedor",sales
+"Oi, tudo bem? quero fazer upgrade do meu plano",sales
+"Por favor, vocês têm desconto para pagamento anual Podem enviar por e-mail?",sales
+"Boa noite, vou reclamar no Reclame Aqui",complaint
+"Olá, já expliquei o mesmo problema para vários atendentes Isso é inaceitável.",complaint
+"Boa tarde, quanto custa o módulo adicional de relatórios Aguardo o contato de um consultor.",sales
+Minha conta foi bloqueada depois de várias tentativas Meu usuário é o mesmo de sempre.,account
+"Prezados, vou registrar reclamação no Procon se não resolverem",complaint
+O modem reinicia sozinho e o wi-fi some O problema começou depois das 14h.,technical
+"Boa tarde, a conexão está muito lenta desde ontem Testei em outro computador e acontece o mesmo.",technical
+Desejo encerrar definitivamente a minha conta Por favor confirmem por e-mail.,cancellation
+"Oi, tudo bem? quero receber a cobrança por e-mail Podem verificar o meu histórico de pagamentos?",billing
+"Boa tarde, prometeram retorno em 24 horas e ninguém ligou Espero uma solução definitiva.",complaint
+"Prezados, fui cobrado duas vezes no cartão Preciso disso resolvido antes do vencimento.",billing
+"Pessoal, meu acesso foi suspenso sem aviso Preciso acessar ainda hoje.",account
+"Pessoal, minha sessão expira a cada poucos minutos Meu usuário é o mesmo de sempre.",account
+"Prezados, quero fazer upgrade do meu plano Aguardo o contato de um consultor.",sales
+Preciso de ajuda. preciso de uma proposta comercial para cinquenta usuários,sales
+Preciso de ajuda. quero falar com o gerente sobre o descaso Quero falar com um supervisor.,complaint
+Pedi reembolso e o dinheiro não voltou Segue o número do pedido para conferência.,billing
+Preciso de ajuda. o modem reinicia sozinho e o wi-fi some Testei em outro computador e acontece o mesmo.,technical
+"Prezados, pedi reembolso e o dinheiro não voltou Segue o número do pedido para conferência.",billing
+"Boa noite, o sistema desconecta minha sessão o tempo todo Meu usuário é o mesmo de sempre.",account
+"Pessoal, nunca fui tão mal tratado por uma empresa Isso é inaceitável.",complaint
+"Olá, não recebi a nota fiscal do último pagamento Podem verificar o meu histórico de pagamentos?",billing
+"Bom dia, o aplicativo fecha sozinho ao abrir o relatório Testei em outro computador e acontece o mesmo.",technical
+"Prezados, aparece tela branca quando tento exportar o arquivo Já reiniciei tudo e continua igual.",technical
+"Boa noite, o débito automático não foi feito e agora tem juros Podem verificar o meu histórico de pagamentos?",billing
+"Olá, a sincronização do estoque está travada Testei em outro computador e acontece o mesmo.",technical
+"Olá, existe período de teste gratuito Aguardo o contato de um consultor.",sales
+"Boa tarde, preciso de uma proposta comercial para cinquenta usuários Aguardo o contato de um consultor.",sales
+"Por favor, quais são as diferenças entre os planos Somos uma empresa de 20 funcionários.",sales
+"Pessoal, recebi aviso de acesso suspeito na minha conta",account
+Preciso de ajuda. quanto custa o módulo adicional de relatórios Aguardo o contato de um consultor.,sales
+"Prezados, o aplicativo fecha sozinho ao abrir o relatório O problema começou depois das 14h.",technical
+"Oi, tudo bem? o pix que fiz não foi reconhecido no pagamento",billing
+"Prezados, existe período de teste gratuito Podem enviar por e-mail?",sales
+"Pessoal, quero contratar mais espaço de armazenamento",sales
+"Boa tarde, não recebi a nota fiscal do último pagamento Segue o número do pedido para conferência.",billing
+"Boa tarde, por favor não renovem a assinatura anual",cancellation
+"Boa tarde, vamos descontinuar o uso do sistema Por favor confirmem por e-mail.",cancellation
+"Oi, tudo bem? prometeram retorno em 24 horas e ninguém ligou Quero falar com um supervisor.",complaint
+Preciso de ajuda. quero parar de ser cobrado e sair do plano Aguardo o protocolo do cancelamento.,cancellation
+"Boa tarde, fui mal atendido na loja Isso é inaceitável.",complaint
+"Boa tarde, quero contratar mais espaço de armazenamento Podem enviar por e-mail?",sales
+"Prezados, depois da atualização o painel não carrega os gráficos O problema começou depois das 14h.",technical
+Preciso de ajuda. o webhook parou de enviar as notificações O problema começou depois das 14h.,technical
+"Prezados, como faço para cancelar o plano sem multa Quero saber se existe multa.",cancellation
+"Bom dia, quero agendar uma demonstração do sistema Aguardo o contato de um consultor.",sales
+"Boa tarde, pedi reembolso e o dinheiro não voltou Segue o número do pedido para conferência.",billing
+Queremos ampliar o contrato para outras filiais Aguardo o contato de um consultor.,sales
+"Boa tarde, como faço para cancelar o plano sem multa Por favor confirmem por e-mail.",cancellation
+Quero desistir da compra dentro do prazo de sete dias Quero saber se existe multa.,cancellation
+"Boa noite, a empresa vai fechar e precisamos cancelar tudo Por favor confirmem por e-mail.",cancellation
+"Boa tarde, apareceu uma taxa que eu não reconheço na minha fatura O comprovante está em anexo.",billing
+"Oi, tudo bem? o aplicativo fecha sozinho ao abrir o relatório O problema começou depois das 14h.",technical
+"Boa tarde, vocês atendem a minha região Aguardo o contato de um consultor.",sales
+"Pessoal, preciso da nota fiscal com os dados da empresa Preciso disso resolvido antes do vencimento.",billing
+"Boa noite, depois da atualização o painel não carrega os gráficos O problema começou depois das 14h.",technical
+O certificado do site dá erro no navegador Testei em outro computador e acontece o mesmo.,technical
+Preciso de ajuda. o valor do reajuste não foi informado,billing
+"Boa tarde, o e-mail corporativo não está sincronizando Isso está parando a nossa operação.",technical
+Vocês têm desconto para pagamento anual Podem enviar por e-mail?,sales
+"Por favor, quero adicionar um novo usuário para minha equipe Já tentei pelo aplicativo também.",account
+"Olá, vamos descontinuar o uso do sistema Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, o sistema desconecta minha sessão o tempo todo Já tentei pelo aplicativo também.",account
+"Boa tarde, recebi aviso de acesso suspeito na minha conta",account
+"Bom dia, não quero mais o serviço, por favor cancelem Aguardo o protocolo do cancelamento.",cancellation
+"Olá, paguei o boleto e o sistema ainda mostra a conta em aberto",billing
+"Pessoal, estou pagando por um serviço que não recebo",complaint
+"Boa noite, já expliquei o mesmo problema para vários atendentes Espero uma solução definitiva.",complaint
+"Prezados, o sistema mostra erro 500 quando salvo um pedido O problema começou depois das 14h.",technical
+"Por favor, nenhuma máquina do escritório abre o sistema O problema começou depois das 14h.",technical
+"Oi, tudo bem? o relatório não gera e mostra mensagem de falha Testei em outro computador e acontece o mesmo.",technical
+"Oi, tudo bem? desligaram a ligação no meio do atendimento Isso é inaceitável.",complaint
+Preciso de ajuda. preciso de um orçamento com treinamento da equipe Somos uma empresa de 20 funcionários.,sales
+"Prezados, quero cadastrar outra pessoa da equipe para usar a conta Meu usuário é o mesmo de sempre.",account
+"Boa noite, a impressão de etiquetas parou depois da atualização Testei em outro computador e acontece o mesmo.",technical
+"Boa noite, o débito automático não foi feito e agora tem juros Segue o número do pedido para conferência.",billing
+"Pessoal, não consigo fazer login na minha conta",account
+"Prezados, quero testar o produto antes de assinar",sales
+Preciso de ajuda. digito a senha correta e o sistema diz que está errada,account
+Preciso de ajuda. a conexão está muito lenta desde ontem Isso está parando a nossa operação.,technical
+"Bom dia, vocês atendem a minha região Aguardo o contato de um consultor.",sales
+Preciso de um orçamento com treinamento da equipe Podem enviar por e-mail?,sales
+"Olá, já abri três chamados e ninguém resolveu",complaint
+"Por favor, quero desistir da compra dentro do prazo de sete dias",cancellation
+Estou decepcionado com a empresa Espero uma solução definitiva.,complaint
+"Prezados, quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.",sales
+"Boa tarde, quero parcelar a fatura em atraso Podem verificar o meu histórico de pagamentos?",billing
+"Oi, tudo bem? preciso dar acesso de administrador a um colega Meu usuário é o mesmo de sempre.",account
+"Bom dia, quero fazer upgrade do meu plano Aguardo o contato de um consultor.",sales
+Como faço para cancelar o plano sem multa,cancellation
+"Bom dia, fui mal atendido na loja Quero falar com um supervisor.",complaint
+"Por favor, o valor do reajuste não foi informado O comprovante está em anexo.",billing
+"Boa noite, preciso da nota fiscal com os dados da empresa O comprovante está em anexo.",billing
+"Bom dia, o valor do reajuste não foi informado",billing
+"Bom dia, já abri três chamados e ninguém resolveu",complaint
+"Oi, tudo bem? quero falar com o gerente sobre o descaso",complaint
+"Por favor, a impressora fiscal não comunica com o sistema Isso está parando a nossa operação.",technical
+Estou decepcionado com a empresa,complaint
+Preciso de ajuda. vou reclamar no Reclame Aqui Quero falar com um supervisor.,complaint
+"Oi, tudo bem? estou pagando por um serviço que não recebo",complaint
+"Pessoal, digito a senha correta e o sistema diz que está errada Meu usuário é o mesmo de sempre.",account
+"Por favor, a velocidade da internet está bem abaixo do contratado Isso está parando a nossa operação.",technical
+"Pessoal, não entendi os valores cobrados neste mês",billing
+"Oi, tudo bem? quero desistir da compra dentro do prazo de sete dias Aguardo o protocolo do cancelamento.",cancellation
+"Pessoal, o webhook parou de enviar as notificações",technical
+"Boa tarde, é um absurdo esperar uma semana por uma resposta Isso é inaceitável.",complaint
+Existe período de teste gratuito Aguardo o contato de um consultor.,sales
+Mudei para fora da área atendida e quero encerrar Quero saber se existe multa.,cancellation
+"Olá, não consigo enviar arquivos, dá erro de timeout",technical
+"Oi, tudo bem? o valor do reajuste não foi informado Preciso disso resolvido antes do vencimento.",billing
+Vou mudar de cidade e preciso encerrar o contrato,cancellation
+"Bom dia, o sistema desconecta minha sessão o tempo todo",account
+"Prezados, gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.",cancellation
+Mudei para fora da área atendida e quero encerrar Por favor confirmem por e-mail.,cancellation
+"Boa tarde, a integração com a API parou de responder O problema começou depois das 14h.",technical
+"Prezados, preciso de uma proposta comercial para cinquenta usuários Podem enviar por e-mail?",sales
+"Boa noite, estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+Quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.,sales
+"Boa tarde, o aplicativo fecha sozinho ao abrir o relatório",technical
+"Pessoal, o valor do reajuste não foi informado Preciso disso resolvido antes do vencimento.",billing
+"Oi, tudo bem? como faço para cancelar o plano sem multa",cancellation
+"Pessoal, o atendimento de vocês é péssimo Espero uma solução definitiva.",complaint
+"Boa tarde, o pagamento no cartão ficou como pendente Preciso disso resolvido antes do vencimento.",billing
+Preciso de ajuda. por favor não renovem a assinatura anual Por favor confirmem por e-mail.,cancellation
+"Por favor, desligaram a ligação no meio do atendimento Quero falar com um supervisor.",complaint
+"Bom dia, quero rescindir o contrato e saber o valor da multa Por favor confirmem por e-mail.",cancellation
+Preciso de ajuda. o certificado do site dá erro no navegador Testei em outro computador e acontece o mesmo.,technical
+"Bom dia, quero contratar mais espaço de armazenamento Somos uma empresa de 20 funcionários.",sales
+"Oi, tudo bem? estou decepcionado com a empresa Espero uma solução definitiva.",complaint
+Não entendi os valores cobrados neste mês Podem verificar o meu histórico de pagamentos?,billing
+"Pessoal, quero testar o produto antes de assinar Somos uma empresa de 20 funcionários.",sales
+"Olá, o sistema desconecta minha sessão o tempo todo",account
+"Prezados, vamos descontinuar o uso do sistema Por favor confirmem por e-mail.",cancellation
+"Bom dia, o certificado do site dá erro no navegador O problema começou depois das 14h.",technical
+"Não quero mais o serviço, por favor cancelem Por favor confirmem por e-mail.",cancellation
+Preciso de ajuda. o link de redefinição de senha expirou Já tentei pelo aplicativo também.,account
+"Por favor, preciso dar acesso de administrador a um colega Preciso acessar ainda hoje.",account
+"Por favor, gostaria de encerrar a assinatura no fim do mês Aguardo o protocolo do cancelamento.",cancellation
+"Oi, tudo bem? quero desistir da compra dentro do prazo de sete dias Por favor confirmem por e-mail.",cancellation
+Aparece que meu usuário não tem permissão para acessar o módulo,account

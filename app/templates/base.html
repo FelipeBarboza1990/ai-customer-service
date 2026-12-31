@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · AI Customer Service</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/api.js" defer></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-logo">✦</span> AI Customer Service</div>
+    <nav class="nav">
+      <a href="/">Dashboard</a>
+      <a href="/tickets">Chamados</a>
+      <a href="/customers">Clientes</a>
+      <a href="/assistant">Assistente de IA</a>
+      <a href="/knowledge">Base de conhecimento</a>
+      <a href="/docs" target="_blank" rel="noopener">API (Swagger)</a>
+    </nav>
+    <div class="spacer"></div>
+    <div class="who">
+      <strong>{{ user.full_name }}</strong>
+      {{ "Administrador" if user.role == "admin" else "Atendente" }} · <a href="#" id="logout">sair</a>
+      <div class="small">IA: {{ ai_provider }}</div>
+    </div>
+  </aside>
+  <main class="main" data-user-id="{{ user.id }}" data-user-role="{{ user.role }}">
+    {% if demo_mode %}
+    <div class="banner">Ambiente de demonstração: todos os clientes, chamados e atendentes são fictícios e o banco é recriado periodicamente.</div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+</body>
+</html>
