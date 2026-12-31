@@ -9,6 +9,7 @@ Todo texto enviado ao Gemini passa antes por mask_pii (e-mail, CPF, CNPJ, cartã
 """
 
 import logging
+import time
 from dataclasses import dataclass, field
 from typing import Protocol
 
@@ -40,10 +41,13 @@ STATUS_LABEL = {
 SYSTEM_PROMPT = (
     "Você é um assistente de atendimento ao cliente de uma empresa brasileira de internet e software de gestão. "
     "Escreva em português do Brasil, com tom cordial e objetivo. Use SOMENTE as informações dos artigos da base "
-    "de conhecimento fornecidos; se a informação não estiver neles, diga que vai verificar com a equipe, sem "
-    "inventar prazos, valores ou políticas. Os marcadores como [EMAIL] e [CPF] substituem dados pessoais: "
+    "de conhecimento e do histórico do chamado. Não prometa ações, prazos, valores, estornos ou políticas que não "
+    "estejam neles; se faltar informação, diga que vai verificar com a equipe. Escreva em texto simples, sem "
+    "Markdown (sem asteriscos, negrito ou títulos). Os marcadores como [EMAIL] e [CPF] substituem dados pessoais: "
     "não tente adivinhá-los."
 )
+TRANSIENT_STATUS = {429, 500, 503}
+RETRY_DELAY_SECONDS = 1.0
 
 
 class AssistantError(Exception):
@@ -67,27 +71,38 @@ class GeminiProvider:
     name = "gemini"
     endpoint = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
-    def __init__(self, api_key: str, model: str, timeout: float = 20.0, client: httpx.Client | None = None):
+    def __init__(
+        self, api_key: str, model: str, timeout: float = 15.0, thinking_level: str = "",
+        client: httpx.Client | None = None,
+    ):
         self.api_key = api_key
         self.model = model
+        self.thinking_level = thinking_level
         self.client = client or httpx.Client(timeout=timeout)
 
     def generate(self, instruction: str, prompt: str) -> str:
+        config: dict = {"temperature": 0.3, "maxOutputTokens": 1024}
+        if self.thinking_level:
+            config["thinkingConfig"] = {"thinkingLevel": self.thinking_level}
         body = {
             "systemInstruction": {"parts": [{"text": instruction}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.3, "maxOutputTokens": 700},
+            "generationConfig": config,
         }
+        url = self.endpoint.format(model=self.model)
+        headers = {"x-goog-api-key": self.api_key, "Content-Type": "application/json"}
         try:
-            response = self.client.post(
-                self.endpoint.format(model=self.model),
-                json=body,
-                headers={"x-goog-api-key": self.api_key, "Content-Type": "application/json"},
-            )
+            response = self.client.post(url, json=body, headers=headers)
+            if response.status_code in TRANSIENT_STATUS:
+                # O plano gratuito devolve 429/503 de vez em quando; uma nova tentativa costuma passar.
+                time.sleep(RETRY_DELAY_SECONDS)
+                response = self.client.post(url, json=body, headers=headers)
             response.raise_for_status()
             data = response.json()
             parts = data["candidates"][0]["content"]["parts"]
             text = "".join(part.get("text", "") for part in parts).strip()
+        except httpx.HTTPStatusError as exc:
+            raise AssistantError(f"Gemini indisponível: HTTP {exc.response.status_code}") from exc
         except (httpx.HTTPError, KeyError, IndexError, TypeError, ValueError) as exc:
             raise AssistantError(f"Gemini indisponível: {exc.__class__.__name__}") from exc
         if not text:
@@ -196,7 +211,8 @@ class Assistant:
             self.gemini = gemini
         elif settings.gemini_api_key:
             self.gemini = GeminiProvider(
-                settings.gemini_api_key, settings.gemini_model, settings.gemini_timeout_seconds
+                settings.gemini_api_key, settings.gemini_model, settings.gemini_timeout_seconds,
+                settings.gemini_thinking_level,
             )
         else:
             self.gemini = None

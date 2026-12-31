@@ -147,7 +147,8 @@ para o modo offline e informa isso na tela.
 | `DATABASE_URL` | `sqlite:///./customer_service.db` | PostgreSQL: `postgresql+psycopg://usuario:senha@host:5432/banco` |
 | `SECRET_KEY` | chave de desenvolvimento | Assina os tokens. **Obrigatório trocar** fora da sua máquina |
 | `GEMINI_API_KEY` | vazio | Liga o Gemini; vazio = modo offline |
-| `GEMINI_MODEL` | `gemini-3.8-flash` | Modelo usado |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Modelo usado (leve: respostas em 1–2 s no plano gratuito) |
+| `GEMINI_THINKING_LEVEL` | `minimal` | Raciocínio interno do modelo; vazio = padrão do modelo |
 | `DEMO_MODE` / `DEMO_PASSWORD` | `false` / vazio | Cria dados fictícios no primeiro start |
 | `COOKIE_SECURE` | `false` | `true` em produção (HTTPS) |
 | `CORS_ORIGINS` | vazio | Origens extras autorizadas a chamar a API pelo navegador |

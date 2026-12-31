@@ -97,7 +97,8 @@ def test_ask_answers_from_knowledge_base(client, agent_headers, kb):
 
 
 def _gemini(handler):
-    return GeminiProvider("chave-de-teste", "modelo-x", client=httpx.Client(transport=httpx.MockTransport(handler)))
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    return GeminiProvider("chave-de-teste", "modelo-x", thinking_level="minimal", client=client)
 
 
 def test_gemini_provider_sends_key_in_header_and_parses_reply():
@@ -113,6 +114,7 @@ def test_gemini_provider_sends_key_in_header_and_parses_reply():
     assert seen["url"].endswith("/models/modelo-x:generateContent")
     assert "chave-de-teste" not in seen["url"] and seen["key"] == "chave-de-teste"
     assert seen["body"]["systemInstruction"]["parts"][0]["text"] == "instrução"
+    assert seen["body"]["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "minimal"}
 
 
 @pytest.mark.parametrize(
@@ -123,9 +125,32 @@ def test_gemini_provider_sends_key_in_header_and_parses_reply():
         httpx.Response(200, json={"candidates": [{"content": {"parts": [{"text": "  "}]}}]}),
     ],
 )
-def test_gemini_provider_errors_become_assistant_error(response):
+def test_gemini_provider_errors_become_assistant_error(response, monkeypatch):
+    monkeypatch.setattr("app.services.assistant.RETRY_DELAY_SECONDS", 0)
     with pytest.raises(AssistantError):
         _gemini(lambda _: response).generate("i", "p")
+
+
+def test_gemini_retries_once_on_transient_error(monkeypatch):
+    monkeypatch.setattr("app.services.assistant.RETRY_DELAY_SECONDS", 0)
+    calls = []
+    ok = {"candidates": [{"content": {"parts": [{"text": "Resposta"}]}}]}
+
+    def flaky(_):
+        calls.append(1)
+        return httpx.Response(503) if len(calls) == 1 else httpx.Response(200, json=ok)
+
+    assert _gemini(flaky).generate("i", "p") == "Resposta" and len(calls) == 2
+
+    calls.clear()
+    with pytest.raises(AssistantError, match="HTTP 429"):
+        _gemini(lambda _: calls.append(1) or httpx.Response(429)).generate("i", "p")
+    assert len(calls) == 2  # uma nova tentativa só, não um laço
+
+    calls.clear()
+    with pytest.raises(AssistantError, match="HTTP 400"):
+        _gemini(lambda _: calls.append(1) or httpx.Response(400)).generate("i", "p")
+    assert len(calls) == 1  # erro do pedido não é repetido
 
 
 def test_mask_pii_patterns():

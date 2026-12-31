@@ -17,8 +17,12 @@ class Settings(BaseSettings):
     token_expire_minutes: int = Field(default=120, ge=5, le=24 * 60)
 
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-3.8-flash"
-    gemini_timeout_seconds: float = 20.0
+    # Modelo leve: no plano gratuito respondeu em 0,7–2 s, contra timeouts frequentes do gemini-3.8-flash.
+    gemini_model: str = "gemini-3.5-flash-lite"
+    # Nível de raciocínio interno. "minimal" evita gastar tokens pensando antes de redigir uma resposta curta.
+    # Vazio = padrão do modelo (use vazio para modelos que não aceitam o parâmetro).
+    gemini_thinking_level: str = "minimal"
+    gemini_timeout_seconds: float = 15.0
 
     demo_mode: bool = False
     demo_password: str = ""
