@@ -11,6 +11,13 @@ Sistema de atendimento ao cliente com **classificação automática de chamados*
 
 > Projeto de portfólio. Todos os clientes, chamados e atendentes são **dados de demonstração fictícios**.
 
+**🔗 Demo online:** <https://ai-customer-service-o7vn.onrender.com> · usuário `camila` (atendente) ou `admin`,
+senha `demo1234` · [formulário do cliente](https://ai-customer-service-o7vn.onrender.com/suporte) ·
+[API (Swagger)](https://ai-customer-service-o7vn.onrender.com/docs)
+
+O plano gratuito do Render hiberna sem uso: o primeiro acesso pode levar até 1 minuto. O banco da demo é
+recriado a cada reinício, então pode testar à vontade.
+
 ![Dashboard](docs/img/dashboard.png)
 
 *English summary at the end.*
@@ -161,7 +168,7 @@ TEST_DATABASE_URL=postgresql+psycopg://usuario:senha@localhost:5432/cs_test pyte
 ruff check .
 ```
 
-48 testes cobrem autenticação, CSRF, limites de tentativa, permissões, regras de status, SLA, filtros,
+50 testes cobrem autenticação, CSRF, limites de tentativa, permissões, regras de status, SLA, filtros,
 formulário público, mascaramento de dados pessoais, fallback do Gemini (com cliente HTTP simulado),
 cálculo das métricas com dados conhecidos, regressão de acurácia do modelo e migrações (o teste falha se
 um modelo mudar sem migração nova). O CI roda tudo em **SQLite e PostgreSQL 16**, faz o build da imagem
@@ -223,7 +230,7 @@ predictions are flagged for human review. Priority comes from **explainable rule
 replies and summaries grounded in a knowledge base, with **personal data masked** before any external
 call. The app also provides a full audit trail, a KPI dashboard (first response time, resolution time,
 SLA compliance, override rate, per-agent performance), a public intake form, JWT/cookie authentication
-with CSRF protection, rate limiting, CSP headers, Alembic migrations, 48 automated tests running on
+with CSRF protection, rate limiting, CSP headers, Alembic migrations, 50 automated tests running on
 SQLite and PostgreSQL in CI, Docker, and a Render blueprint. All data is fictitious demo data.
 
 ## Autor

@@ -83,6 +83,9 @@ def create_app() -> FastAPI:
             response.headers["Content-Security-Policy"] = DOCS_CSP
         if request.url.path.startswith("/api/"):
             response.headers.setdefault("Cache-Control", "no-store")
+        if settings.cookie_secure:
+            # Só com HTTPS (produção): o navegador passa a recusar HTTP neste domínio.
+            response.headers.setdefault("Strict-Transport-Security", "max-age=31536000")
         return response
 
     @app.exception_handler(IntegrityError)

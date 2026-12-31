@@ -110,3 +110,11 @@ def test_demo_users_cannot_be_locked_out_in_demo_mode(client, users, admin_heade
     assert r.status_code == 200  # "agente" não é usuário da demo
     r = client.patch(f"/api/users/{users['admin'].id}", headers=admin_headers, json={"full_name": "Outro Nome"})
     assert r.status_code == 403
+
+
+def test_hsts_only_when_serving_over_https(client, monkeypatch):
+    from app.config import get_settings
+
+    assert "Strict-Transport-Security" not in client.get("/health").headers
+    monkeypatch.setattr(get_settings(), "cookie_secure", True)
+    assert client.get("/health").headers["Strict-Transport-Security"] == "max-age=31536000"
